@@ -18,3 +18,4 @@ python -m http.server 8765 --directory _site
 - El mapa de color del plano interpola entre sensores (inverso del cuadrado de la distancia por el aire, rodeando paredes; puertas consideradas abiertas). Es una estimación visual, sin variación vertical.
 - La animación usa `api/timeline/`: la media de cada sensor cada 10 minutos, sin lecturas dudosas. Si no hay registro nuevo se mantiene el último valor, siempre que el dispositivo haya enviado algo en las últimas 24 h.
 - El estilo «Contornos» divide el rango en bandas de intervalo redondo y dibuja las isolíneas (marching squares). En 3D, las isolíneas se sitúan a 1,15 m.
+- El histórico carga de una vez el resumen de 10 minutos de todos los sensores. Al ver menos de 3 días, pide las lecturas originales de los sensores seleccionados.

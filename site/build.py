@@ -184,7 +184,7 @@ def build(out, include_private):
     marker.touch()
     (out / ".nojekyll").touch()
 
-    for name in ("index.html", "style.css", "datasource.js", "heatmap.js", "ui.js"):
+    for name in ("index.html", "style.css", "datasource.js", "heatmap.js", "ui.js", "history.js"):
         shutil.copyfile(ROOT / "site" / name, out / name)
     copy_viewer(web, out)
     assets = out / "assets"

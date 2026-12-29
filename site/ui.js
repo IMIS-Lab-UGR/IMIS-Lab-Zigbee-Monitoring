@@ -146,7 +146,8 @@
 
  // Aviso superior con la fecha de los datos.
  const refreshBase=refreshSnapshot;
- refreshSnapshot=async()=>{const info=await refreshBase();$("notice").textContent="Última lectura: "+dateFormat(info.generated_at_utc)+". Histórico hasta el "+new Date(info.last_day+"T12:00:00Z").toLocaleDateString("es-ES",{day:"numeric",month:"long"})+". La página no se actualiza en directo.";return info;};
+ refreshSnapshot=async()=>{const info=await refreshBase();dataNotice(info);return info;};
+ const dataNotice=info=>{$("notice").textContent="Última lectura: "+dateFormat(info.generated_at_utc)+". Histórico hasta el "+new Date(info.last_day+"T12:00:00Z").toLocaleDateString("es-ES",{day:"numeric",month:"long"})+". La página no se actualiza en directo.";};
  renderMini=()=>{};
  renderStats=updateReadings;
  renderDetail=()=>{updateDetail();drawCurve();};
@@ -156,4 +157,6 @@
  go=next=>goBase(next==="map"?"overview":next);
  document.addEventListener("click",e=>{const o=document.querySelector(".view-options[open]");if(o&&!o.contains(e.target))o.open=false;});
  ensureModel();
+ // app.js puede haber terminado de iniciarse antes de cargar este archivo.
+ if(devices.length)refreshSnapshot().catch(()=>{});
 }

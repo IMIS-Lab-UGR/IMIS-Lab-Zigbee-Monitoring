@@ -1,15 +1,15 @@
 "use strict";
-/* Fuente de datos estática para GitHub Pages. Sustituye a web/datasource.js y
-   ofrece la misma interfaz (status, latest, history) leyendo archivos generados
-   por site/build.py. Se carga antes que app.js. */
+/* Fuente de datos estática para GitHub Pages: lee los archivos generados por
+   site/build.py. Sustituye a web/datasource.js y se carga antes que app.js.
+   El histórico lo consulta history.js con siteTimeline y siteDay. */
 const siteCache=new Map();
-let siteStatus=null,siteInventory=null;
+let siteStatus=null;
 async function siteJson(path){
  const r=await fetch(path,{cache:"no-cache"});
  if(!r.ok)throw Error("No se pudo cargar "+path+" ("+r.status+").");
  return r.json();
 }
-// Resumen de 10 minutos de todas las mediciones de un día, para animar el mapa.
+// Resumen de 10 minutos de todas las mediciones de un día.
 const siteTimeline=day=>siteGzip("timeline/"+day);
 const siteDay=(day,device)=>siteGzip("history/"+day+"/"+device);
 async function siteGzip(key){
@@ -28,35 +28,9 @@ async function siteGzip(key){
  }
  return siteCache.get(key);
 }
-async function siteDevice(entity){
- siteInventory??=siteJson("./assets/inventory.json");
- const inv=await siteInventory;
- for(const d of inv.devices)if(d.entities.some(e=>e.entity_id===entity))return d.device;
- const r=inv.router_entities.find(e=>e.entity_id===entity);
- if(r)return r.device;
- throw Error("Variable desconocida.");
-}
 const historicalSource={
  async status(){siteStatus=await siteJson("./api/status.json");siteAdapt(siteStatus);return siteStatus;},
  latest:()=>siteJson("./api/latest.json"),
- async history(entity,start,end){
-  const t0=Date.parse(start),t1=Date.parse(end),device=await siteDevice(entity),known=new Set(siteStatus.day_list);
-  const loaded=[],missing=[];
-  for(let t=Math.floor(t0/864e5)*864e5;t<t1;t+=864e5){const day=new Date(t).toISOString().slice(0,10);(known.has(day)?loaded:missing).push(day);}
-  const hide=document.getElementById("hideSuspect").checked,rows=[];let suspect=0;
-  for(const file of await Promise.all(loaded.map(day=>siteDay(day,device)))){
-   const e=file[entity];if(!e)continue;
-   const bad=new Set(e.x);let t=0;
-   for(let i=0;i<e.s.length;i++){
-    t+=e.t[i];if(t<t0||t>=t1)continue;
-    if(bad.has(i)){suspect++;if(hide)continue;}
-    const time=new Date(t).toISOString();
-    rows.push({time,state:e.s[i],unit:e.unit,quality:bad.has(i)?"suspect":e.q[i]||"recorded",last_changed:e.c[i]||time});
-   }
-  }
-  document.getElementById("suspectCount").textContent=suspect?" ("+suspect.toLocaleString("es-ES")+(hide?" ocultas)":" incluidas)"):"";
-  return {rows,loaded_days:loaded,missing_days:missing};
- }
 };
 // Quita de los selectores lo que no se publica; el router solo aparece con --include-private.
 function siteAdapt(info){
@@ -66,4 +40,3 @@ function siteAdapt(info){
   if(!info.private_included&&["occupancy","opening"].includes(category))o.remove();
  }
 }
-document.getElementById("hideSuspect").addEventListener("change",()=>loadHistory());
