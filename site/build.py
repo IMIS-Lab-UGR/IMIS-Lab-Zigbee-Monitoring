@@ -7,7 +7,7 @@ No modifica web/ ni data/. Solo necesita la biblioteca estándar de Python.
 Por defecto NO publica presencia, apertura ni router: revelan cuándo hay gente
 en el laboratorio y detalles de su conexión.
 """
-import argparse, csv, gzip, hashlib, io, json, os, shutil, statistics
+import argparse, csv, gzip, hashlib, io, json, os, re, shutil, statistics
 from collections import defaultdict
 from concurrent.futures import ProcessPoolExecutor
 from datetime import datetime, timezone
@@ -151,6 +151,22 @@ def build_day(job):
     return day, {"flagged": flagged, "bins": bins, "active": dict(active)}
 
 
+def copy_viewer(web, out):
+    """Copia app.js y viewer.js con los colores de esta página."""
+    app = (web / "app.js").read_text(encoding="utf-8")
+    html = (out / "index.html").read_text(encoding="utf-8")
+    missing = sorted(set(re.findall(r'\$\("(\w+)"\)', app)) - set(re.findall(r'\bid="(\w+)"', html)))
+    if missing:
+        raise SystemExit("web/app.js usa elementos que faltan en site/index.html: " + ", ".join(missing))
+    for old, new in {"#007d83": "#1b1b19", "#467582": "#1b1b19", "#496e7a": "#62625d", "#617880": "#62625d",
+                     "#7e9ca5": "#8b8b84", "#8a9ba2": "#62625d", "#e0e8eb": "#e4e4df"}.items():
+        app = app.replace(old, new)
+    (out / "app.js").write_text(app, encoding="utf-8", newline="\n")
+    viewer = (web / "viewer.js").read_text(encoding="utf-8")
+    viewer = viewer.replace("gl.clearColor(.944,.961,.965,1)", "gl.clearColor(1,1,1,1)")
+    (out / "viewer.js").write_text(viewer, encoding="utf-8", newline="\n")
+
+
 def build(out, include_private):
     data, web = ROOT / "data", ROOT / "web"
     manifest = read_json(data / "manifest.json")
@@ -168,16 +184,9 @@ def build(out, include_private):
     marker.touch()
     (out / ".nojekyll").touch()
 
-    for name in ("index.html", "style.css", "app.js", "viewer.js"):
-        shutil.copyfile(web / name, out / name)
-    for name in ("datasource.js", "heatmap.js"):
+    for name in ("index.html", "style.css", "datasource.js", "heatmap.js", "ui.js"):
         shutil.copyfile(ROOT / "site" / name, out / name)
-    html, tag = (out / "index.html").read_text(encoding="utf-8"), '<script src="./app.js" defer></script>'
-    if html.count(tag) != 1:
-        raise SystemExit("web/index.html ha cambiado: no encuentro dónde cargar heatmap.js.")
-    (out / "index.html").write_text(html.replace(tag, tag + '\n<script src="./heatmap.js" defer></script>'), encoding="utf-8")
-    with (out / "style.css").open("a", encoding="utf-8") as f:
-        f.write((ROOT / "site" / "extra.css").read_text(encoding="utf-8"))
+    copy_viewer(web, out)
     assets = out / "assets"
     assets.mkdir()
     for name in ("lab.glb", "fallback-plan.png"):

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Medidas ambientales del laboratorio IMIS-Lab, Universidad de Granada.">
+<title>IMIS-Lab: medidas ambientales</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+<script src="./datasource.js" defer></script>
+<script src="./app.js" defer></script>
+<script src="./heatmap.js" defer></script>
+<script src="./ui.js" defer></script>
+</head>
+<body>
+<header class="site-head">
+ <p class="site-name"><strong>IMIS-Lab</strong> <span>Medidas ambientales del laboratorio</span></p>
+ <nav aria-label="Secciones">
+  <button class="nav active" data-page="overview">Plano</button>
+  <button class="nav" data-page="sensors">Sensores</button>
+  <button class="nav" data-page="history">Histórico</button>
+  <button class="nav" data-page="system">Estado</button>
+ </nav>
+</header>
+<main>
+<h1 id="pageTitle" class="sr-only">Medidas ambientales</h1>
+<div id="notice" class="notice" role="status">Cargando medidas…</div>
+
+<section id="overview">
+ <div id="workspace" class="workspace">
+  <div class="plan">
+   <div class="controls" id="mapControls">
+    <label class="layer-pick">Variable <select id="layer"></select></label>
+    <div class="switch" role="group" aria-label="Vista"><button id="view2" class="sel" aria-pressed="true">Planta</button><button id="view3" aria-pressed="false">3D</button></div>
+    <details class="view-options"><summary>Opciones de vista</summary><div id="viewOptions">
+     <label class="check"><input id="walls" type="checkbox" checked> Paredes</label>
+     <label class="check"><input id="furniture" type="checkbox" checked> Mobiliario</label>
+     <label class="check" id="aoLabel"><input id="ao" type="checkbox" disabled> Sombras (3D)</label>
+     <label>Cámara 3D <select id="projection" disabled><option value="perspective">Perspectiva</option><option value="orthographic" selected>Ortográfica</option></select></label>
+    </div></details>
+   </div>
+   <div id="viewport" class="viewport unloaded">
+    <img id="fallbackPlan" alt="Planta del laboratorio" hidden>
+    <canvas id="modelCanvas" aria-label="Plano del laboratorio"></canvas>
+    <canvas id="markerLeaders" aria-hidden="true"></canvas>
+    <div id="markers" class="markers"></div>
+    <div id="viewMessage" class="view-message">Cargando plano…</div>
+    <div class="view-help" id="viewHelp"></div>
+    <div class="zoom" id="viewNorth"><button id="zoomIn" disabled aria-label="Acercar">+</button><button id="zoomOut" disabled aria-label="Alejar">−</button><button id="resetView" disabled>Centrar</button></div>
+   </div>
+   <p id="markerStatus" class="note" hidden></p>
+  </div>
+  <aside>
+   <div id="stats"></div>
+   <div id="deviceDetail"></div>
+  </aside>
+ </div>
+ <div id="overviewList" hidden><div id="overviewDevices"></div></div>
+</section>
+
+<section id="map" hidden><div id="mapMount"></div></section>
+
+<section id="sensors" hidden>
+ <div class="controls">
+  <label>Buscar <input id="search" type="search" placeholder="T4, humedad…"></label>
+  <label>Tipo <select id="filter"><option value="">Todos</option></select></label>
+  <label class="check"><input id="diagToggle" type="checkbox"> Incluir diagnóstico</label>
+  <button id="exportCurrent" class="push">Descargar CSV</button>
+ </div>
+ <div id="sensorGrid"></div>
+</section>
+
+<section id="history" hidden>
+ <div class="controls">
+  <label class="wide">Medida <select id="histEntity"></select></label>
+  <label>Desde <input id="start" type="datetime-local"></label>
+  <label>Hasta <input id="end" type="datetime-local"></label>
+  <button id="historyLoad" class="main" disabled>Consultar</button>
+  <button id="historyCSV" disabled>Descargar CSV</button>
+ </div>
+ <label class="check" title="PM2.5: picos aislados. CO₂: valores por debajo de 300 ppm. Los datos originales no se modifican."><input id="hideSuspect" type="checkbox" checked> Ocultar lecturas dudosas<span id="suspectCount"></span></label>
+ <p id="histMessage" class="note">Selecciona una variable y un intervalo.</p>
+ <div class="history-chart-wrap" id="historyChartWrap"><canvas id="historyChart" tabindex="0" aria-label="Gráfica del histórico. Usa las flechas para recorrer las muestras" aria-describedby="historyHint"></canvas><canvas id="historyHoverCanvas" aria-hidden="true"></canvas><div id="historyTooltip" class="tooltip" role="tooltip" hidden><div id="historyTooltipLabel"></div><strong id="historyTooltipValue"></strong><div id="historyTooltipTime"></div></div></div>
+ <div id="histSummary" class="summary-row"></div>
+ <p id="historyHint" class="note" hidden>Pasa el cursor sobre la gráfica, o usa las flechas del teclado, para leer cada muestra.</p>
+ <div id="historyKeyboardAnnouncement" class="sr-only" role="status" aria-live="polite"></div>
+</section>
+
+<section id="system" hidden>
+ <div id="systemStats" class="figures"></div>
+ <div id="systemTable" class="scroll"></div>
+ <p id="archiveInfo" class="note"></p>
+ <div id="routerCard" hidden>
+  <h2>Conexión móvil</h2>
+  <p><span id="routerSystemUsed"></span><span id="routerSystemQuota"></span> (<span id="routerSystemPercent"></span>). <span id="routerSystemRemaining"></span>. <span id="routerUpdate"></span></p>
+  <dl id="routerMetrics"></dl>
+  <form id="routerQuotaForm" class="controls"><label>Cupo de referencia (GB) <input type="number" id="routerQuotaInput" min="0.001" max="100000" step="any" required></label><button type="submit">Guardar</button><span id="routerQuotaNotice" class="note" role="status"></span></form>
+ </div>
+</section>
+</main>
+<footer>Medidas experimentales. No sustituyen a los equipos de alarma ni a sus verificaciones.</footer>
+
+<!-- app.js escribe en estos elementos, que esta página no muestra. -->
+<div hidden>
+ <span id="currentPage"></span><span id="webVersion"></span><div id="connection"><i></i><span></span></div>
+ <button id="refreshLocal"></button><button id="loadModel"></button><button id="routerDetails"></button>
+ <span id="routerSystemStatus"></span><div id="routerSystemProgress"><div id="routerSystemBar"></div></div>
+ <span id="routerMiniStatus"></span><span id="routerMiniUsed"></span><span id="routerMiniQuota"></span><span id="routerMiniPercent"></span><span id="routerMiniRemaining"></span><span id="routerMiniOperator"></span><span id="routerMiniNetwork"></span><span id="routerMiniSignal"></span><span id="routerMiniRX"></span><span id="routerMiniTX"></span><div id="routerMiniProgress"><div id="routerMiniBar"></div></div>
+</div>
+</body>
+</html>

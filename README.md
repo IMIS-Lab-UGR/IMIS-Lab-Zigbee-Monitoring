@@ -1,9 +1,12 @@
 # IMIS-Lab-Zigbee-Monitoring
+
+**Ver la web: <https://imis-lab-ugr.github.io/IMIS-Lab-Zigbee-Monitoring/>**
+
 Environmental monitoring system and digital twin of IMIS-Lab, including automated sensor data acquisition, historical archives and interactive visualisation.
 
 ## Web
 
-`site/build.py` genera en `_site/` una web estática con el visor de `web/` y los datos de `data/`. El workflow `.github/workflows/pages.yml` la publica en GitHub Pages con cada cambio en `main`.
+`site/build.py` genera en `_site/` una web estática con la interfaz de `site/`, el visor de `web/` y los datos de `data/`. El workflow `.github/workflows/pages.yml` la publica en GitHub Pages con cada cambio en `main`.
 
 ```
 python site/build.py

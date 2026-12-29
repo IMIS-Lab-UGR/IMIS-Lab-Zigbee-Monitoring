@@ -58,10 +58,17 @@ class HeatGrid{
   return out;
  }
 }
+const heatSteps=[1,2,2.5,5,10];
+// Intervalos entre isolíneas que dejan entre 2 y 20 bandas.
+function contourSteps(lo,hi){
+ const span=hi-lo,out=[];if(!(span>0))return out;
+ for(let x=Math.floor(Math.log10(span))-2;x<=Math.log10(span);x++)for(const k of heatSteps.slice(0,4)){const v=Number((k*10**x).toPrecision(6));if(span/v>=2&&span/v<=20)out.push(v);}
+ return out;
+}
 // Niveles en múltiplos de 1, 2, 2,5 o 5 × 10ⁿ: el intervalo que más se acerque a siete bandas.
-function contourLevels(lo,hi,target=7){
+function contourLevels(lo,hi,fixedStep,target=7){
  if(!(hi>lo))return {step:0,levels:[]};
- const raw=(hi-lo)/target,base=10**Math.floor(Math.log10(raw)),gap=v=>Math.abs((hi-lo)/v-target),step=[1,2,2.5,5,10].map(k=>k*base).reduce((a,b)=>gap(b)<gap(a)?b:a),levels=[];
+ const raw=(hi-lo)/target,base=10**Math.floor(Math.log10(raw)),gap=v=>Math.abs((hi-lo)/v-target),step=fixedStep||heatSteps.map(k=>k*base).reduce((a,b)=>gap(b)<gap(a)?b:a),levels=[];
  for(let k=Math.floor(lo/step)+1;k*step<hi-step*1e-6;k++)levels.push(Number((k*step).toPrecision(12)));
  return {step,levels};
 }
@@ -104,31 +111,39 @@ function contourLines(grid,field,level){
  segments.forEach((g,n)=>{if(!used[n])lines.push(walk(g[0],n));});               // Cerradas.
  return lines;
 }
+const heatMap={onchange:null};
 if(typeof document!=="undefined"){
  let grid=null,gridLoad=null,on=true,field=null,range=null,heatUnit="",heatSerial=0,pointed=null;
  // Reproducción: tl es el periodo cargado; frame, el intervalo mostrado (null = última instantánea).
  let tl=null,frame=null,playing=false,clock=0,position=0,loadSerial=0;
- const toggle=el("label","check"),box=el("input");box.type="checkbox";box.checked=true;box.disabled=true;toggle.append(box," Mapa de color");
+ const toggle=el("label","check"),box=el("input");box.type="checkbox";box.checked=true;box.disabled=true;toggle.append(box," Colores");
  const style=el("select");style.setAttribute("aria-label","Estilo del mapa");
  for(const [v,t] of [["gradient","Degradado"],["contour","Contornos"]]){const o=el("option","",t);o.value=v;style.append(o);}
  const styleKey="imis-lab:heat-style:v1";style.value=safeRead(styleKey)==="contour"?"contour":"gradient";
  style.onchange=()=>{safeSave(styleKey,style.value);updateHeat();};
- $("furniture").parentElement.after(toggle,style);
+ // Separación entre isolíneas, por capa; vacío = automática.
+ const spacing=el("label"),stepPick=el("select"),chosen=new Map();spacing.append("Cada ",stepPick);
+ stepPick.onchange=()=>{chosen.set(layer[0],Number(stepPick.value));updateHeat();};
+ $("viewOptions").prepend(toggle);$("mapControls").querySelector(".switch").after(style,spacing);
  const labels=el("canvas","heat-labels");labels.setAttribute("aria-hidden","true");$("markerLeaders").before(labels);
  let contours=[],contourStep=0;
  const legend=el("div","heat-legend");legend.hidden=true;
  const low=el("span","num"),bar=el("span","heat-bar"),high=el("span","num"),here=el("strong","heat-here"),note=el("small","small-muted");
  legend.append(low,bar,high,here,note);$("viewport").after(legend);
- const time=el("div","heat-time"),play=el("button","primary small","▶ Reproducir"),slider=el("input"),stamp=el("strong","heat-stamp","Última instantánea"),back=el("button","secondary small","Último dato");
+ const time=el("div","timeline"),strip=el("div","controls"),curve=el("div","curve"),play=el("button","main","Reproducir"),slider=el("input"),stamp=el("strong","heat-stamp","Última lectura"),back=el("button","","Volver a la última lectura");
  const choice=(label,options,value)=>{const s=el("select");s.setAttribute("aria-label",label);for(const [v,t] of options){const o=el("option","",t);o.value=v;s.append(o);}s.value=value;return s;};
  const period=choice("Periodo",[["1","Último día"],["3","3 días"],["7","7 días"],["30","30 días"]],"3"),speed=choice("Velocidad",[["1","1 h/s"],["3","3 h/s"],["6","6 h/s"],["24","1 día/s"]],"3");
  slider.type="range";slider.min=0;slider.max=1;slider.value=1;slider.step=1;slider.setAttribute("aria-label","Instante del histórico");
- back.disabled=true;time.append(play,slider,stamp,period,speed,back);legend.before(time);
+ back.hidden=true;strip.append(play,stamp,period,speed,back);
+ curve.id="sensorCurve";for(const id of ["curveBase","curveOver"]){const c=el("canvas");c.id=id;c.setAttribute("aria-hidden","true");curve.append(c);}
+ const tip=el("div","tooltip");tip.id="curveTip";tip.hidden=true;curve.append(tip);
+ const title=el("p","note");title.id="curveTitle";
+ time.append(strip,title,curve,slider);legend.after(time);
  const heatFormat=v=>v.toLocaleString("es-ES",{maximumFractionDigits:range&&range[1]-range[0]<1?2:1})+(heatUnit?" "+heatUnit:"");
 
  const mappable=()=>!!layer[2]&&!["occupancy","opening"].includes(layer[2]);
  const mapDevices=()=>devices.filter(d=>d.category===layer[2]&&positions[d.device]);
- const valueAt=e=>tl.data[Math.floor(frame/tl.bins)]?.entities?.[e.entity_id]?.[frame%tl.bins]??null;
+ const valueAt=(e,k=frame)=>tl.data[Math.floor(k/tl.bins)]?.entities?.[e.entity_id]?.[k%tl.bins]??null;
  function samples(){
   if(!mappable())return [];
   return mapDevices().map(d=>{
@@ -147,10 +162,12 @@ if(typeof document!=="undefined"){
    if(serial!==heatSerial)return;
   }
   setupHeat();time.hidden=!mappable();
-  if(!mappable()){pause();frame=null;}
+  if(!mappable()){pause();frame=null;slider.value=slider.max;}
   if(frame!==null)labelMarkers();
-  stampTime();
-  const list=samples();box.disabled=list.length<2&&frame===null;style.disabled=box.disabled||!on;contours=[];
+  stampTime();heatMap.onchange?.();
+  // La curva necesita el histórico: se carga la primera vez que se muestra el plano.
+  if(!tl&&!loadSerial)loadPeriod().then(ok=>{if(ok){slider.value=slider.max;if(frame===null)stampTime();heatMap.onchange?.();}});
+  const list=samples();box.disabled=list.length<2&&frame===null;style.disabled=box.disabled||!on;spacing.hidden=true;contours=[];
   if(!on||list.length<2){field=null;legend.hidden=true;viewer.invalidate();return;}
   field=grid.field(list);heatUnit=list[0].unit;
   const v=list.map(s=>s.value);range=frame===null?[Math.min(...v),Math.max(...v)]:periodRange();
@@ -168,14 +185,28 @@ if(typeof document!=="undefined"){
   else bar.style.background=flat?"rgb("+heatColor(ramp,.3)+")":"linear-gradient(90deg,"+ramp.join()+")";
   showPointed();
   const ys=list.map(s=>s.y),same=Math.max(...ys)-Math.min(...ys)<.3;
-  note.textContent=(banded?"Isolíneas cada "+levelText(contourStep)+(heatUnit?" "+heatUnit:"")+". ":"")+(flat?"Todos los sensores marcan lo mismo. ":frame===null?"":"Escala fija para todo el periodo. ")+"Estimación a partir de "+list.length+" sensores"+(same?" situados a una altura similar (~"+(ys.reduce((a,b)=>a+b)/ys.length).toLocaleString("es-ES",{maximumFractionDigits:2})+" m): el color no cambia con la altura.":". El color no cambia con la altura.");
+  note.textContent=(flat?"Todos los sensores marcan lo mismo. ":"")+"Valores estimados entre "+list.length+" sensores"+(same?", todos a unos "+(ys.reduce((a,b)=>a+b)/ys.length).toLocaleString("es-ES",{maximumFractionDigits:2})+" m del suelo":"")+"; no se mide la variación con la altura."+(frame===null||flat?"":" La escala es la misma en todo el periodo.");
   viewer.invalidate();
  }
  // Tantos decimales como necesite el intervalo: 2,5 → 1; 0,0025 → 4.
  const levelText=v=>{let d=0;while(d<8&&Math.abs(contourStep*10**d-Math.round(contourStep*10**d))>1e-6)d++;return v.toLocaleString("es-ES",{minimumFractionDigits:d,maximumFractionDigits:d});};
  const bandColor=(ramp,k,n)=>heatColor(ramp,n<2?.5:k/(n-1));
+ function currentLevels(){
+  const steps=contourSteps(...range),want=chosen.get(layer[0]);
+  return contourLevels(...range,steps.includes(want)?want:0);
+ }
+ function updateSpacing(){
+  const steps=contourSteps(...range),key=steps.join()+heatUnit,want=chosen.get(layer[0]);spacing.hidden=false;
+  // Solo se rehace si cambia, para no cerrar el desplegable durante la animación.
+  if(stepPick.dataset.key!==key){
+   stepPick.dataset.key=key;
+   stepPick.replaceChildren(...[0,...steps].map(v=>{const o=el("option","",v?v.toLocaleString("es-ES",{maximumFractionDigits:6})+(heatUnit?" "+heatUnit:""):"automático");o.value=v;return o;}));
+  }
+  stepPick.value=steps.includes(want)?want:0;
+ }
  function drawBands(ramp){
-  const {step,levels}=contourLevels(...range),colors=Array.from({length:levels.length+1},(_,k)=>bandColor(ramp,k,levels.length+1));
+  updateSpacing();
+  const {step,levels}=currentLevels(),colors=Array.from({length:levels.length+1},(_,k)=>bandColor(ramp,k,levels.length+1));
   contourStep=step;
   // Textura con más detalle que la rejilla, para que las bandas sigan a las isolíneas.
   const zoom=4,{nx,nz}=grid,W=nx*zoom,H=nz*zoom,pixels=new Uint8Array(W*H*4);
@@ -199,10 +230,10 @@ if(typeof document!=="undefined"){
   viewer.heat.lines(contours);
  }
  function bandLegend(ramp){
-  const {levels}=contourLevels(...range),n=levels.length+1;
+  const {levels}=currentLevels(),n=levels.length+1,every=Math.ceil(n/9);
   for(let k=0;k<n;k++){
    const b=el("span");b.style.background="rgb("+bandColor(ramp,k,n)+")";
-   if(k<levels.length)b.append(el("i","",levelText(levels[k])));
+   if(k<levels.length&&k%every===0)b.append(el("i","",levelText(levels[k])));
    bar.append(b);
   }
  }
@@ -212,7 +243,7 @@ if(typeof document!=="undefined"){
   if(labels.width!==pw||labels.height!==ph){labels.width=pw;labels.height=ph;}
   const ctx=labels.getContext("2d");ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,w,h);
   if(!field||!contours.length)return;
-  ctx.font="600 11px system-ui,sans-serif";ctx.textAlign="center";ctx.textBaseline="middle";ctx.lineWidth=3.5;ctx.lineJoin="round";
+  ctx.font='bold 11.5px "Helvetica Neue",Helvetica,Arial,sans-serif';ctx.textAlign="center";ctx.textBaseline="middle";ctx.lineWidth=3.5;ctx.lineJoin="round";
   const taken=markerNodes.filter(m=>!m.b.hidden).map(({b})=>{const x=parseFloat(b.style.left),y=parseFloat(b.style.top);return [x-b.offsetWidth/2,y-b.offsetHeight/2,x+b.offsetWidth/2,y+b.offsetHeight/2];});
   for(const {level,points} of contours){
    const line=points.map(p=>viewer.project({x:p[0],y:viewer.heat.lineY(),z:p[1]}));
@@ -225,7 +256,7 @@ if(typeof document!=="undefined"){
     if(!p.visible||box[0]<0||box[1]<0||box[2]>w||box[3]>h||taken.some(t=>box[0]<t[2]&&box[2]>t[0]&&box[1]<t[3]&&box[3]>t[1]))continue;
     const a=line[Math.max(0,k-3)],b=line[Math.min(line.length-1,k+3)];let angle=Math.atan2(b.y-a.y,b.x-a.x);
     if(angle>Math.PI/2)angle-=Math.PI;else if(angle<-Math.PI/2)angle+=Math.PI;
-    ctx.save();ctx.translate(p.x,p.y);ctx.rotate(angle);ctx.strokeStyle="#ffffffe6";ctx.strokeText(text,0,0);ctx.fillStyle="#172b36";ctx.fillText(text,0,0);ctx.restore();
+    ctx.save();ctx.translate(p.x,p.y);ctx.rotate(angle);ctx.strokeStyle="#ffffffe6";ctx.strokeText(text,0,0);ctx.fillStyle="#1b1b19";ctx.fillText(text,0,0);ctx.restore();
     taken.push(box);break;
    }
   }
@@ -250,9 +281,10 @@ if(typeof document!=="undefined"){
    b.classList.toggle("offline",v===null);b.title=b.dataset.device+" · "+s.textContent;
   }
  }
+ const stampOf=k=>new Date(tl.start+k*tl.step).toLocaleString("es-ES",{weekday:"short",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"});
  function stampTime(){
-  back.disabled=frame===null;
-  stamp.textContent=frame===null?"Última instantánea":new Date(tl.start+frame*tl.step).toLocaleString("es-ES",{weekday:"short",day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"});
+  back.hidden=frame===null;
+  stamp.textContent=frame===null?"Última lectura":stampOf(frame);
   slider.setAttribute("aria-valuetext",stamp.textContent);
   if(frame!==null)slider.value=frame;
  }
@@ -272,7 +304,7 @@ if(typeof document!=="undefined"){
   }catch(e){if(serial===loadSerial){stamp.textContent="No se pudo cargar: "+e.message;}return false;}
  }
  function show(k){frame=Math.min(tl.count-1,Math.max(tl.first,Math.floor(k)));updateHeat();}
- function pause(){playing=false;play.textContent="▶ Reproducir";}
+ function pause(){playing=false;play.textContent="Reproducir";}
  function tick(now){
   if(!playing)return;
   if(!modelVisible()||document.hidden){pause();return;}
@@ -285,7 +317,7 @@ if(typeof document!=="undefined"){
   if(playing){pause();return;}
   if(!await loadPeriod())return;
   position=frame===null||frame>=tl.count-1?tl.first:frame;
-  playing=true;play.textContent="❚❚ Pausa";clock=performance.now();show(position);requestAnimationFrame(tick);
+  playing=true;play.textContent="Pausa";clock=performance.now();show(position);requestAnimationFrame(tick);
  };
  slider.oninput=async()=>{
   // Antes de cargar, el control solo indica la proporción recorrida.
@@ -293,8 +325,11 @@ if(typeof document!=="undefined"){
   pause();if(!await loadPeriod())return;
   show(fresh?tl.first+fraction*(tl.count-1-tl.first):Number(slider.value));
  };
- period.onchange=async()=>{const active=frame!==null;pause();frame=null;if(await loadPeriod()&&active)show(tl.first);else updateHeat();};
+ period.onchange=async()=>{const active=frame!==null;pause();frame=null;if(await loadPeriod()&&active)show(tl.first);else{slider.value=slider.max;updateHeat();}};
  back.onclick=()=>{pause();frame=null;slider.value=slider.max;buildMarkers();};
+ // Lo que necesita ui.js para seguir el instante mostrado.
+ Object.defineProperties(heatMap,{frame:{get:()=>frame},tl:{get:()=>tl}});
+ Object.assign(heatMap,{valueAt,stamp:stampOf,range:periodRange,seek:k=>{if(tl){pause();show(k);}}});
  // Añade el dibujo a la instancia del visor, dentro de su mismo ciclo de render.
  function setupHeat(){
   if(viewer.heat)return;
@@ -318,7 +353,7 @@ if(typeof document!=="undefined"){
     vec2 xy=vec2(2.0*dot(p,uRight),2.0*dot(p,uUp))/uSpan;float z=dot(p,uOut);
     if(uCamera.x>0.5){float d=uCamera.y-z,n=uCamera.z,f=uCamera.w;gl_Position=vec4(xy*uCamera.y,(f+n)/(f-n)*d-2.0*f*n/(f-n),d);}
     else gl_Position=vec4(xy,-z/40.0,1.0);
-   }`,`precision mediump float;void main(){gl_FragColor=vec4(0.09,0.17,0.21,1.0)*0.8;}`);
+   }`,`precision mediump float;void main(){gl_FragColor=vec4(0.106,0.106,0.098,1.0)*0.8;}`);
   const R={};for(const n of ["uCenter","uRight","uUp","uOut","uSpan","uCamera","uY","uHalf"])R[n]=gl.getUniformLocation(ribbon,n);
   const point=gl.getAttribLocation(ribbon,"aPoint"),side=gl.getAttribLocation(ribbon,"aSide"),strip=gl.createBuffer();let stripCount=0;
   const lines=list=>{
@@ -378,4 +413,4 @@ if(typeof document!=="undefined"){
  // app.js llama a buildMarkers al cambiar de capa, de datos o de vista.
  const markersBase=buildMarkers;
  buildMarkers=function(){markersBase();updateHeat();};
-}else module.exports={HeatGrid,contourLevels,contourLines};
+}else module.exports={HeatGrid,contourSteps,contourLevels,contourLines};

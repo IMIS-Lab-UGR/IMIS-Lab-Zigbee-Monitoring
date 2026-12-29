@@ -58,26 +58,12 @@ const historicalSource={
   return {rows,loaded_days:loaded,missing_days:missing};
  }
 };
-// Ajusta la interfaz al contenido publicado, sin modificar index.html ni app.js.
+// Quita de los selectores lo que no se publica; el router solo aparece con --include-private.
 function siteAdapt(info){
+ document.getElementById("routerCard").hidden=!info.private_included;
  for(const id of ["layer","filter"])for(const o of [...document.getElementById(id).options]){
   const category=id==="layer"?{occ:"occupancy",open:"opening"}[o.value]:o.value;
   if(!info.private_included&&["occupancy","opening"].includes(category))o.remove();
  }
- if(!info.private_included){
-  document.querySelector(".router-mini").style.display="none";
-  document.getElementById("routerCard").style.display="none";
- }
 }
-{
- const label=document.createElement("label");label.className="check";
- label.title="PM2.5: picos aislados. CO₂: valores por debajo de 300 ppm. Los datos originales no se modifican.";
- label.style.cssText="display:flex;flex-direction:row;align-items:center;gap:6px";
- const box=document.createElement("input");box.type="checkbox";box.id="hideSuspect";box.checked=true;
- const count=document.createElement("span");count.id="suspectCount";
- label.append(box," Ocultar lecturas dudosas",count);
- box.addEventListener("change",()=>loadHistory());
- document.querySelector(".history-toolbar").append(label);
- const note=document.getElementById("archiveInfo").nextElementSibling;
- if(note)note.textContent="Página estática de solo lectura generada desde el repositorio. No conecta con Home Assistant.";
-}
+document.getElementById("hideSuspect").addEventListener("change",()=>loadHistory());
