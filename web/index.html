@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>IMIS-Lab · Monitorización</title>
+<link rel="stylesheet" href="./style.css">
+<script src="./datasource.js" defer></script>
+<script src="./app.js" defer></script>
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+ <div class="brand"><div class="logo"><svg viewBox="0 0 42 42" aria-hidden="true"><path d="M7 30V12l7 7 7-11 7 11 7-7v18" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 34h28M21 8v22" stroke="currentColor" stroke-width="1.5" opacity=".65"/></svg></div><div><strong>IMIS-Lab</strong><small>Digital twin</small></div></div>
+ <nav aria-label="Navegación">
+  <button class="nav active" data-page="overview"><span class="navicon">▦</span>Vista general</button>
+  <button class="nav" data-page="map"><span class="navicon">◇</span>Modelo del lab</button>
+  <button class="nav" data-page="sensors"><span class="navicon">◉</span>Sensores</button>
+  <button class="nav" data-page="history"><span class="navicon">⌁</span>Histórico</button>
+  <button class="nav" data-page="system"><span class="navicon">⚙</span>Sistema</button>
+ </nav>
+ <section class="router-mini" aria-label="Monitorización de datos móviles">
+  <div class="router-mini-head"><span class="router-mini-title"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19v-3m5 3v-6m5 6V9m5 10V4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>Datos LTE</span><span id="routerMiniStatus" class="router-mini-status">Sin datos</span></div>
+  <div class="router-mini-usage">
+   <div class="router-mini-amount"><strong id="routerMiniUsed">—</strong><small id="routerMiniQuota">/ 5 GB</small></div>
+   <div class="router-progress" role="progressbar" aria-label="Uso del cupo de datos de referencia" aria-valuemin="0" aria-valuemax="100" id="routerMiniProgress"><div id="routerMiniBar" class="router-progress-fill"></div></div>
+   <div class="router-mini-row"><span id="routerMiniPercent">— %</span><span id="routerMiniRemaining">— libres*</span></div>
+  </div>
+  <div class="router-mini-details">
+   <div class="router-mini-row"><span id="routerMiniOperator">—</span><span id="routerMiniNetwork">—</span></div>
+   <div class="router-mini-row"><span>Señal</span><strong id="routerMiniSignal">—</strong></div>
+   <div class="router-mini-speeds"><span title="Última velocidad de descarga registrada">↓ <span id="routerMiniRX">—</span></span><span title="Última velocidad de subida registrada">↑ <span id="routerMiniTX">—</span></span></div>
+  </div>
+  <div class="router-mini-foot"><small>Ciclo sin confirmar*</small><button id="routerDetails" class="router-details-link" type="button">Detalles →</button></div>
+ </section>
+ <div class="sidefoot"><span class="mini-dot"></span> GitHub · Histórico<small id="webVersion">IMIS-Lab · v1.0.0</small></div>
+</aside>
+<main>
+<header class="topbar"><div><div class="crumb">IMIS-Lab / <span id="currentPage">Vista general</span></div><h1 id="pageTitle">Monitorización ambiental</h1></div><div class="head-actions"><div id="connection" class="connection"><i></i><span>Sin conexión</span></div><button id="refreshLocal" class="secondary">Recargar vista</button></div></header>
+<div id="notice" class="notice" role="status">Cargando la última instantánea sincronizada desde GitHub…</div>
+<section id="overview" class="page">
+ <div id="stats" class="stats"></div>
+ <div class="workspace" id="workspace">
+  <article class="card model-card" id="modelCard">
+   <div class="card-head"><div><h2>Modelo del laboratorio</h2><p id="modelSubtitle">IFC4 · Geometría real · Posiciones sincronizadas</p></div><div class="seg" role="group" aria-label="Vista"><button id="view2" class="sel" aria-pressed="true">2D</button><button id="view3" aria-pressed="false">3D</button></div></div>
+   <div class="toolbar"><label for="layer">Capa</label><select id="layer"></select><div class="spacer"></div><label for="projection" class="camera-label">Cámara</label><select id="projection" aria-label="Tipo de proyección 3D" disabled><option value="perspective">Perspectiva</option><option value="orthographic" selected>Ortográfica</option></select><label class="check" id="aoLabel" title="Oclusión ambiental (SSAO) en 3D"><input id="ao" type="checkbox" disabled> AO</label><label class="check"><input id="walls" type="checkbox" checked> Paredes</label><label class="check"><input id="furniture" type="checkbox" checked> Mobiliario</label><button id="zoomOut" disabled class="secondary small" aria-label="Alejar">−</button><button id="zoomIn" disabled class="secondary small" aria-label="Acercar">+</button><button id="resetView" disabled class="secondary small" title="Centrar modelo">⟳ Centrar</button></div>
+   <div id="viewport" class="viewport unloaded"><img id="fallbackPlan" alt="Vista superior del modelo IFC" hidden><canvas id="modelCanvas" aria-label="Modelo 3D del laboratorio"></canvas><canvas id="markerLeaders" aria-hidden="true"></canvas><div id="markers" class="markers"></div><div id="viewMessage" class="view-message"><div class="model-placeholder"><strong>Modelo bajo demanda</strong><p>Consulta las mediciones sin descargar la geometría 3D.</p><button id="loadModel" class="primary">Cargar modelo · 2,4 MB</button></div></div><div class="view-help" id="viewHelp">Arrastra para desplazar · rueda para zoom</div><div id="viewNorth" class="view-north">PLANTA <span>↑</span></div></div>
+   <div class="map-footer"><div><span class="legend-dot"></span> Sensor de la capa <span class="approx-dot"></span> Posición estimada</div><span id="markerStatus" class="marker-status" hidden></span><span class="small-muted">Solo lectura</span></div>
+  </article>
+  <article class="card detail-card" id="detailCard"><div class="card-head"><div><h2>Sensor seleccionado</h2><p>Mediciones y ubicación</p></div></div><div id="deviceDetail" class="detail-body"></div></article>
+ </div>
+ <article class="card" id="overviewList"><div class="card-head"><div><h2>Dispositivos del laboratorio</h2><p>Inventario de entidades integradas</p></div><button class="secondary" data-go="sensors">Ver todos</button></div><div id="overviewDevices" class="mini-grid"></div></article>
+</section>
+<section id="map" class="page" hidden><div id="mapMount"></div></section>
+<section id="sensors" class="page" hidden>
+ <article class="card"><div class="card-head"><div><h2>Inventario de sensores</h2><p>Inventario sincronizado desde GitHub</p></div><button id="exportCurrent" class="secondary">Exportar estados CSV</button></div>
+ <div class="toolbar"><input id="search" type="search" placeholder="Buscar ID, variable o entidad"><select id="filter"><option value="">Todas las categorías</option></select><label class="check"><input id="diagToggle" type="checkbox"> Diagnóstico</label></div><div id="sensorGrid" class="sensor-grid"></div></article>
+</section>
+<section id="history" class="page" hidden>
+ <article class="card"><div class="card-head"><div><h2>Historial de mediciones</h2><p>Archivos diarios exportados a GitHub · fechas en tu hora local</p></div><button id="historyCSV" class="secondary" disabled>Descargar CSV</button></div>
+ <div class="toolbar history-toolbar"><label>Variable<select id="histEntity"></select></label><label>Desde<input id="start" type="datetime-local"></label><label>Hasta<input id="end" type="datetime-local"></label><button id="historyLoad" class="primary" disabled>Consultar</button></div>
+ <div class="chart-body"><div id="histMessage" class="muted">Selecciona una variable y un intervalo.</div><div class="history-chart-wrap" id="historyChartWrap"><canvas id="historyChart" tabindex="0" aria-label="Gráfico de historial: usa las flechas izquierda y derecha para recorrer las muestras" aria-describedby="historyHint"></canvas><canvas id="historyHoverCanvas" aria-hidden="true"></canvas><div id="historyTooltip" class="history-tooltip" role="tooltip" hidden><div id="historyTooltipLabel" class="history-tooltip-label"></div><div id="historyTooltipValue" class="history-tooltip-value"></div><div id="historyTooltipTime" class="history-tooltip-time"></div></div></div><div id="historyHint" class="history-hint" hidden>Pasa el cursor o toca la gráfica para consultar una muestra. Con el teclado, utiliza las flechas.</div><div id="historyKeyboardAnnouncement" class="sr-only" role="status" aria-live="polite"></div><div id="histSummary" class="summary-row"></div></div></article>
+</section>
+<section id="system" class="page" hidden>
+ <article class="card router-card" id="routerCard">
+  <div class="card-head"><div><h2>Conexión móvil del laboratorio</h2><p>TP-Link · Últimas lecturas exportadas, no en directo</p></div><span class="pill" id="routerSystemStatus">Sin datos</span></div>
+  <div class="router-system-body">
+   <div class="router-system-usage">
+    <div class="router-usage-heading"><div><div class="router-label">Contador de datos del router</div><div class="router-system-amount"><strong id="routerSystemUsed">—</strong><span id="routerSystemQuota"> / 5 GB</span></div></div><div class="router-usage-percent" id="routerSystemPercent">— %</div></div>
+    <div class="router-progress router-progress-large" id="routerSystemProgress" role="progressbar" aria-label="Uso del cupo de datos de referencia" aria-valuemin="0" aria-valuemax="100"><div id="routerSystemBar" class="router-progress-fill"></div></div>
+    <div class="router-usage-caption"><span id="routerSystemRemaining">Saldo estimado: —</span><span id="routerUpdate">Sin lectura del contador</span></div>
+    <p class="router-cycle-note">El cupo es una referencia del plan de la SIM. No se ha confirmado cuándo se reinicia el contador; el saldo será correcto si coincide con el ciclo de Vodafone. No se realizan reinicios ni cortes automáticos.</p>
+    <form class="router-quota-form" id="routerQuotaForm"><label for="routerQuotaInput">Cupo de referencia (GB)</label><div class="router-quota-controls"><input type="number" id="routerQuotaInput" min="0.001" max="100000" step="any" value="5" required inputmode="decimal"><button type="submit" class="secondary small">Guardar</button></div><span id="routerQuotaNotice" class="small-muted" role="status">Ajuste local de este navegador.</span></form>
+   </div>
+   <div class="router-system-details"><div class="router-metrics-head"><h3>Estado de la conexión</h3></div><dl class="router-metric-grid" id="routerMetrics"></dl></div>
+  </div>
+ </article>
+ <article class="card"><div class="card-head"><div><h2>Estado de la red de sensores</h2><p>Disponibilidad de entidades y diagnóstico</p></div></div><div id="systemStats" class="stats system-stats"></div><div id="systemTable" class="system-table"></div></article>
+ <article class="card security"><h2>Fuente de datos y privacidad</h2><p id="archiveInfo">Cargando información del archivo histórico…</p><p>El lanzador consulta únicamente el repositorio privado y conserva una caché local. Esta página es de solo lectura y no conecta con Home Assistant.</p></article>
+</section>
+<footer>IMIS-Lab · Monitorización experimental · Los indicadores no sustituyen los equipos de alarma ni sus verificaciones.</footer>
+</main></div>
+</body></html>

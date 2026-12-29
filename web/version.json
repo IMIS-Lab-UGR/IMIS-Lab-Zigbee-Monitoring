@@ -1,0 +1,33 @@
+{
+  "application": "IMIS-Lab-HomeAssistant-Viewer",
+  "changelog": [
+    "Initial release of IMIS-Lab Historical Viewer."
+  ],
+  "entry_point": "index.html",
+  "files": {
+    "app.js": {
+      "bytes": 42862,
+      "sha256": "0eabf0ce3788530a91f39030c91ea0af4b94358b54b184f0f56455e54f96b333"
+    },
+    "datasource.js": {
+      "bytes": 637,
+      "sha256": "e6dcfc84a244f1f515919a196a3d6f3ee782f8aff678fc73b3dfd70ef24e359c"
+    },
+    "index.html": {
+      "bytes": 11372,
+      "sha256": "9f8c54197bb4b4d6b4b89f8fce81d1f281e772bf2f20ee0b504e5cd0d5a07bbe"
+    },
+    "style.css": {
+      "bytes": 20459,
+      "sha256": "ef89852dfba3911849ac84312eda80ca0be003b71145e567aa1bebc2ba5f0576"
+    },
+    "viewer.js": {
+      "bytes": 19603,
+      "sha256": "a8bbc18f0440e0d022f179ec7205d38268b3ad9bce84292958269cac2531b23d"
+    }
+  },
+  "minimum_launcher_version": "1.0.0",
+  "schema_version": 1,
+  "updated_at_utc": "2026-12-29T12:48:12Z",
+  "version": "1.0.0"
+}
