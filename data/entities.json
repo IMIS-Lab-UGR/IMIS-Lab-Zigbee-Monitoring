@@ -1,0 +1,1959 @@
+{
+  "entities": [
+    {
+      "category": "temperature_humidity",
+      "device": "T1",
+      "device_class": "battery",
+      "entity_id": "sensor.temp1_snzb_02p_bateria",
+      "name": "T1 Batería",
+      "role": "diagnostic",
+      "unit": "%"
+    },
+    {
+      "category": "temperature_humidity",
+      "device": "T1",
+      "device_class": "temperature",
+      "entity_id": "sensor.temp1_snzb_02p_temperatura",
+      "name": "T1 Temperatura",
+      "role": "measurement",
+      "unit": "°C"
+    },
+    {
+      "category": "temperature_humidity",
+      "device": "T1",
+      "device_class": "humidity",
+      "entity_id": "sensor.temp1_snzb_02p_humedad",
+      "name": "T1 Humedad",
+      "role": "measurement",
+      "unit": "%"
+    },
+    {
+      "category": "temperature_humidity",
+      "device": "T2",
+      "device_class": "battery",
+      "entity_id": "sensor.ewelink_snzb_02p_bateria",
+      "name": "T2 Batería",
+      "role": "diagnostic",
+      "unit": "%"
+    },
+    {
+      "category": "temperature_humidity",
+      "device": "T2",
+      "device_class": "temperature",
+      "entity_id": "sensor.ewelink_snzb_02p_temperatura",
+      "name": "T2 Temperatura",
+      "role": "measurement",
+      "unit": "°C"
+    },
+    {
+      "category": "temperature_humidity",
+      "device": "T2",
+      "device_class": "humidity",
+      "entity_id": "sensor.ewelink_snzb_02p_humedad",
+      "name": "T2 Humedad",
+      "role": "measurement",
+      "unit": "%"
+    },
+    {
+      "category": "temperature_humidity",
+      "device": "T3",
+      "device_class": "battery",
+      "entity_id": "sensor.t3_bateria",
+      "name": "T3 Batería",
+      "role": "diagnostic",
+      "unit": "%"
+    },
+    {
+      "category": "temperature_humidity",
+      "device": "T3",
+      "device_class": "temperature",
+      "entity_id": "sensor.t3_temperatura",
+      "name": "T3 Temperatura",
+      "role": "measurement",
+      "unit": "°C"
+    },
+    {
+      "category": "temperature_humidity",
+      "device": "T3",
+      "device_class": "humidity",
+      "entity_id": "sensor.t3_humedad",
+      "name": "T3 Humedad",
+      "role": "measurement",
+      "unit": "%"
+    },
+    {
+      "category": "temperature_humidity",
+      "device": "T4",
+      "device_class": "battery",
+      "entity_id": "sensor.t4_bateria",
+      "name": "T4 Batería",
+      "role": "diagnostic",
+      "unit": "%"
+    },
+    {
+      "category": "temperature_humidity",
+      "device": "T4",
+      "device_class": "temperature",
+      "entity_id": "sensor.t4_temperatura",
+      "name": "T4 Temperatura",
+      "role": "measurement",
+      "unit": "°C"
+    },
+    {
+      "category": "temperature_humidity",
+      "device": "T4",
+      "device_class": "humidity",
+      "entity_id": "sensor.t4_humedad",
+      "name": "T4 Humedad",
+      "role": "measurement",
+      "unit": "%"
+    },
+    {
+      "category": "temperature_humidity",
+      "device": "T5",
+      "device_class": "battery",
+      "entity_id": "sensor.t5_bateria",
+      "name": "T5 Batería",
+      "role": "diagnostic",
+      "unit": "%"
+    },
+    {
+      "category": "temperature_humidity",
+      "device": "T5",
+      "device_class": "temperature",
+      "entity_id": "sensor.t5_temperatura",
+      "name": "T5 Temperatura",
+      "role": "measurement",
+      "unit": "°C"
+    },
+    {
+      "category": "temperature_humidity",
+      "device": "T5",
+      "device_class": "humidity",
+      "entity_id": "sensor.t5_humedad",
+      "name": "T5 Humedad",
+      "role": "measurement",
+      "unit": "%"
+    },
+    {
+      "category": "temperature_humidity",
+      "device": "T6",
+      "device_class": "battery",
+      "entity_id": "sensor.t6_bateria",
+      "name": "T6 Batería",
+      "role": "diagnostic",
+      "unit": "%"
+    },
+    {
+      "category": "temperature_humidity",
+      "device": "T6",
+      "device_class": "temperature",
+      "entity_id": "sensor.t6_temperatura",
+      "name": "T6 Temperatura",
+      "role": "measurement",
+      "unit": "°C"
+    },
+    {
+      "category": "temperature_humidity",
+      "device": "T6",
+      "device_class": "humidity",
+      "entity_id": "sensor.t6_humedad",
+      "name": "T6 Humedad",
+      "role": "measurement",
+      "unit": "%"
+    },
+    {
+      "category": "temperature_humidity",
+      "device": "T7",
+      "device_class": "battery",
+      "entity_id": "sensor.t7_bateria",
+      "name": "T7 Batería",
+      "role": "diagnostic",
+      "unit": "%"
+    },
+    {
+      "category": "temperature_humidity",
+      "device": "T7",
+      "device_class": "temperature",
+      "entity_id": "sensor.t7_temperatura",
+      "name": "T7 Temperatura",
+      "role": "measurement",
+      "unit": "°C"
+    },
+    {
+      "category": "temperature_humidity",
+      "device": "T7",
+      "device_class": "humidity",
+      "entity_id": "sensor.t7_humedad",
+      "name": "T7 Humedad",
+      "role": "measurement",
+      "unit": "%"
+    },
+    {
+      "category": "temperature_humidity",
+      "device": "T8",
+      "device_class": "battery",
+      "entity_id": "sensor.t8_bateria",
+      "name": "T8 Batería",
+      "role": "diagnostic",
+      "unit": "%"
+    },
+    {
+      "category": "temperature_humidity",
+      "device": "T8",
+      "device_class": "temperature",
+      "entity_id": "sensor.t8_temperatura",
+      "name": "T8 Temperatura",
+      "role": "measurement",
+      "unit": "°C"
+    },
+    {
+      "category": "temperature_humidity",
+      "device": "T8",
+      "device_class": "humidity",
+      "entity_id": "sensor.t8_humedad",
+      "name": "T8 Humedad",
+      "role": "measurement",
+      "unit": "%"
+    },
+    {
+      "category": "temperature_humidity",
+      "device": "T9",
+      "device_class": "battery",
+      "entity_id": "sensor.t9_bateria",
+      "name": "T9 Batería",
+      "role": "diagnostic",
+      "unit": "%"
+    },
+    {
+      "category": "temperature_humidity",
+      "device": "T9",
+      "device_class": "temperature",
+      "entity_id": "sensor.t9_temperatura",
+      "name": "T9 Temperatura",
+      "role": "measurement",
+      "unit": "°C"
+    },
+    {
+      "category": "temperature_humidity",
+      "device": "T9",
+      "device_class": "humidity",
+      "entity_id": "sensor.t9_humedad",
+      "name": "T9 Humedad",
+      "role": "measurement",
+      "unit": "%"
+    },
+    {
+      "category": "temperature_humidity",
+      "device": "T10",
+      "device_class": "battery",
+      "entity_id": "sensor.t10_bateria",
+      "name": "T10 Batería",
+      "role": "diagnostic",
+      "unit": "%"
+    },
+    {
+      "category": "temperature_humidity",
+      "device": "T10",
+      "device_class": "temperature",
+      "entity_id": "sensor.t10_temperatura",
+      "name": "T10 Temperatura",
+      "role": "measurement",
+      "unit": "°C"
+    },
+    {
+      "category": "temperature_humidity",
+      "device": "T10",
+      "device_class": "humidity",
+      "entity_id": "sensor.t10_humedad",
+      "name": "T10 Humedad",
+      "role": "measurement",
+      "unit": "%"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ1",
+      "device_class": "temperature",
+      "entity_id": "sensor.aq1_temperatura",
+      "name": "AQ1 Temperatura",
+      "role": "measurement",
+      "unit": "°C"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ1",
+      "device_class": "humidity",
+      "entity_id": "sensor.aq1_humedad",
+      "name": "AQ1 Humedad",
+      "role": "measurement",
+      "unit": "%"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ1",
+      "device_class": "pm25",
+      "entity_id": "sensor.aq1_pm2_5",
+      "name": "AQ1 PM2.5",
+      "role": "measurement",
+      "unit": "μg/m³"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ1",
+      "device_class": null,
+      "entity_id": "sensor.aq1_concentracion_de_formaldehido",
+      "name": "AQ1 Concentración de formaldehído",
+      "role": "measurement",
+      "unit": "ppm"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ1",
+      "device_class": "carbon_dioxide",
+      "entity_id": "sensor.aq1_dioxido_de_carbono",
+      "name": "AQ1 Dióxido de carbono",
+      "role": "measurement",
+      "unit": "ppm"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ1",
+      "device_class": "volatile_organic_compounds",
+      "entity_id": "sensor.aq1_compuestos_organicos_volatiles",
+      "name": "AQ1 Compuestos orgánicos volátiles",
+      "role": "measurement",
+      "unit": "μg/m³"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ2",
+      "device_class": "temperature",
+      "entity_id": "sensor.aq2_temperatura",
+      "name": "AQ2 Temperatura",
+      "role": "measurement",
+      "unit": "°C"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ2",
+      "device_class": "humidity",
+      "entity_id": "sensor.aq2_humedad",
+      "name": "AQ2 Humedad",
+      "role": "measurement",
+      "unit": "%"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ2",
+      "device_class": "pm25",
+      "entity_id": "sensor.aq2_pm2_5",
+      "name": "AQ2 PM2.5",
+      "role": "measurement",
+      "unit": "μg/m³"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ2",
+      "device_class": null,
+      "entity_id": "sensor.aq2_concentracion_de_formaldehido",
+      "name": "AQ2 Concentración de formaldehído",
+      "role": "measurement",
+      "unit": "ppm"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ2",
+      "device_class": "carbon_dioxide",
+      "entity_id": "sensor.aq2_dioxido_de_carbono",
+      "name": "AQ2 Dióxido de carbono",
+      "role": "measurement",
+      "unit": "ppm"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ2",
+      "device_class": "volatile_organic_compounds",
+      "entity_id": "sensor.aq2_compuestos_organicos_volatiles",
+      "name": "AQ2 Compuestos orgánicos volátiles",
+      "role": "measurement",
+      "unit": "μg/m³"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ3",
+      "device_class": "temperature",
+      "entity_id": "sensor.aq3_temperatura",
+      "name": "AQ3 Temperatura",
+      "role": "measurement",
+      "unit": "°C"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ3",
+      "device_class": "humidity",
+      "entity_id": "sensor.aq3_humedad",
+      "name": "AQ3 Humedad",
+      "role": "measurement",
+      "unit": "%"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ3",
+      "device_class": "pm25",
+      "entity_id": "sensor.aq3_pm2_5",
+      "name": "AQ3 PM2.5",
+      "role": "measurement",
+      "unit": "μg/m³"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ3",
+      "device_class": null,
+      "entity_id": "sensor.aq3_concentracion_de_formaldehido",
+      "name": "AQ3 Concentración de formaldehído",
+      "role": "measurement",
+      "unit": "ppm"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ3",
+      "device_class": "carbon_dioxide",
+      "entity_id": "sensor.aq3_dioxido_de_carbono",
+      "name": "AQ3 Dióxido de carbono",
+      "role": "measurement",
+      "unit": "ppm"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ3",
+      "device_class": "volatile_organic_compounds",
+      "entity_id": "sensor.aq3_compuestos_organicos_volatiles",
+      "name": "AQ3 Compuestos orgánicos volátiles",
+      "role": "measurement",
+      "unit": "μg/m³"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ4",
+      "device_class": "temperature",
+      "entity_id": "sensor.aq4_temperatura",
+      "name": "AQ4 Temperatura",
+      "role": "measurement",
+      "unit": "°C"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ4",
+      "device_class": "humidity",
+      "entity_id": "sensor.aq4_humedad",
+      "name": "AQ4 Humedad",
+      "role": "measurement",
+      "unit": "%"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ4",
+      "device_class": "pm25",
+      "entity_id": "sensor.aq4_pm2_5",
+      "name": "AQ4 PM2.5",
+      "role": "measurement",
+      "unit": "μg/m³"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ4",
+      "device_class": null,
+      "entity_id": "sensor.aq4_concentracion_de_formaldehido",
+      "name": "AQ4 Concentración de formaldehído",
+      "role": "measurement",
+      "unit": "ppm"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ4",
+      "device_class": "carbon_dioxide",
+      "entity_id": "sensor.aq4_dioxido_de_carbono",
+      "name": "AQ4 Dióxido de carbono",
+      "role": "measurement",
+      "unit": "ppm"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ4",
+      "device_class": "volatile_organic_compounds",
+      "entity_id": "sensor.aq4_compuestos_organicos_volatiles",
+      "name": "AQ4 Compuestos orgánicos volátiles",
+      "role": "measurement",
+      "unit": "μg/m³"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ5",
+      "device_class": "temperature",
+      "entity_id": "sensor.aq5_temperatura",
+      "name": "AQ5 Temperatura",
+      "role": "measurement",
+      "unit": "°C"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ5",
+      "device_class": "humidity",
+      "entity_id": "sensor.aq5_humedad",
+      "name": "AQ5 Humedad",
+      "role": "measurement",
+      "unit": "%"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ5",
+      "device_class": "pm25",
+      "entity_id": "sensor.aq5_pm2_5",
+      "name": "AQ5 PM2.5",
+      "role": "measurement",
+      "unit": "μg/m³"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ5",
+      "device_class": null,
+      "entity_id": "sensor.aq5_concentracion_de_formaldehido",
+      "name": "AQ5 Concentración de formaldehído",
+      "role": "measurement",
+      "unit": "ppm"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ5",
+      "device_class": "carbon_dioxide",
+      "entity_id": "sensor.aq5_dioxido_de_carbono",
+      "name": "AQ5 Dióxido de carbono",
+      "role": "measurement",
+      "unit": "ppm"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ5",
+      "device_class": "volatile_organic_compounds",
+      "entity_id": "sensor.aq5_compuestos_organicos_volatiles",
+      "name": "AQ5 Compuestos orgánicos volátiles",
+      "role": "measurement",
+      "unit": "μg/m³"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ6",
+      "device_class": "temperature",
+      "entity_id": "sensor.aq6_temperatura",
+      "name": "AQ6 Temperatura",
+      "role": "measurement",
+      "unit": "°C"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ6",
+      "device_class": "humidity",
+      "entity_id": "sensor.aq6_humedad",
+      "name": "AQ6 Humedad",
+      "role": "measurement",
+      "unit": "%"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ6",
+      "device_class": "pm25",
+      "entity_id": "sensor.aq6_pm2_5",
+      "name": "AQ6 PM2.5",
+      "role": "measurement",
+      "unit": "μg/m³"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ6",
+      "device_class": null,
+      "entity_id": "sensor.aq6_concentracion_de_formaldehido",
+      "name": "AQ6 Concentración de formaldehído",
+      "role": "measurement",
+      "unit": "ppm"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ6",
+      "device_class": "carbon_dioxide",
+      "entity_id": "sensor.aq6_dioxido_de_carbono",
+      "name": "AQ6 Dióxido de carbono",
+      "role": "measurement",
+      "unit": "ppm"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ6",
+      "device_class": "volatile_organic_compounds",
+      "entity_id": "sensor.aq6_compuestos_organicos_volatiles",
+      "name": "AQ6 Compuestos orgánicos volátiles",
+      "role": "measurement",
+      "unit": "μg/m³"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ7",
+      "device_class": "temperature",
+      "entity_id": "sensor.aq7_temperatura",
+      "name": "AQ7 Temperatura",
+      "role": "measurement",
+      "unit": "°C"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ7",
+      "device_class": "humidity",
+      "entity_id": "sensor.aq7_humedad",
+      "name": "AQ7 Humedad",
+      "role": "measurement",
+      "unit": "%"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ7",
+      "device_class": "pm25",
+      "entity_id": "sensor.aq7_pm2_5",
+      "name": "AQ7 PM2.5",
+      "role": "measurement",
+      "unit": "μg/m³"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ7",
+      "device_class": null,
+      "entity_id": "sensor.aq7_concentracion_de_formaldehido",
+      "name": "AQ7 Concentración de formaldehído",
+      "role": "measurement",
+      "unit": "ppm"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ7",
+      "device_class": "carbon_dioxide",
+      "entity_id": "sensor.aq7_dioxido_de_carbono",
+      "name": "AQ7 Dióxido de carbono",
+      "role": "measurement",
+      "unit": "ppm"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ7",
+      "device_class": "volatile_organic_compounds",
+      "entity_id": "sensor.aq7_compuestos_organicos_volatiles",
+      "name": "AQ7 Compuestos orgánicos volátiles",
+      "role": "measurement",
+      "unit": "μg/m³"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ8",
+      "device_class": "temperature",
+      "entity_id": "sensor.aq8_temperatura",
+      "name": "AQ8 Temperatura",
+      "role": "measurement",
+      "unit": "°C"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ8",
+      "device_class": "humidity",
+      "entity_id": "sensor.aq8_humedad",
+      "name": "AQ8 Humedad",
+      "role": "measurement",
+      "unit": "%"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ8",
+      "device_class": "pm25",
+      "entity_id": "sensor.aq8_pm2_5",
+      "name": "AQ8 PM2.5",
+      "role": "measurement",
+      "unit": "μg/m³"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ8",
+      "device_class": null,
+      "entity_id": "sensor.aq8_concentracion_de_formaldehido",
+      "name": "AQ8 Concentración de formaldehído",
+      "role": "measurement",
+      "unit": "ppm"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ8",
+      "device_class": "carbon_dioxide",
+      "entity_id": "sensor.aq8_dioxido_de_carbono",
+      "name": "AQ8 Dióxido de carbono",
+      "role": "measurement",
+      "unit": "ppm"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ8",
+      "device_class": "volatile_organic_compounds",
+      "entity_id": "sensor.aq8_compuestos_organicos_volatiles",
+      "name": "AQ8 Compuestos orgánicos volátiles",
+      "role": "measurement",
+      "unit": "μg/m³"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ9",
+      "device_class": "temperature",
+      "entity_id": "sensor.aq9_temperatura",
+      "name": "AQ9 Temperatura",
+      "role": "measurement",
+      "unit": "°C"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ9",
+      "device_class": "humidity",
+      "entity_id": "sensor.aq9_humedad",
+      "name": "AQ9 Humedad",
+      "role": "measurement",
+      "unit": "%"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ9",
+      "device_class": "pm25",
+      "entity_id": "sensor.aq9_pm2_5",
+      "name": "AQ9 PM2.5",
+      "role": "measurement",
+      "unit": "μg/m³"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ9",
+      "device_class": null,
+      "entity_id": "sensor.aq9_concentracion_de_formaldehido",
+      "name": "AQ9 Concentración de formaldehído",
+      "role": "measurement",
+      "unit": "ppm"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ9",
+      "device_class": "carbon_dioxide",
+      "entity_id": "sensor.aq9_dioxido_de_carbono",
+      "name": "AQ9 Dióxido de carbono",
+      "role": "measurement",
+      "unit": "ppm"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ9",
+      "device_class": "volatile_organic_compounds",
+      "entity_id": "sensor.aq9_compuestos_organicos_volatiles",
+      "name": "AQ9 Compuestos orgánicos volátiles",
+      "role": "measurement",
+      "unit": "μg/m³"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ10",
+      "device_class": "temperature",
+      "entity_id": "sensor.aq10_temperatura",
+      "name": "AQ10 Temperatura",
+      "role": "measurement",
+      "unit": "°C"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ10",
+      "device_class": "humidity",
+      "entity_id": "sensor.aq10_humedad",
+      "name": "AQ10 Humedad",
+      "role": "measurement",
+      "unit": "%"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ10",
+      "device_class": "pm25",
+      "entity_id": "sensor.aq10_pm2_5",
+      "name": "AQ10 PM2.5",
+      "role": "measurement",
+      "unit": "μg/m³"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ10",
+      "device_class": null,
+      "entity_id": "sensor.aq10_concentracion_de_formaldehido",
+      "name": "AQ10 Concentración de formaldehído",
+      "role": "measurement",
+      "unit": "ppm"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ10",
+      "device_class": "carbon_dioxide",
+      "entity_id": "sensor.aq10_dioxido_de_carbono",
+      "name": "AQ10 Dióxido de carbono",
+      "role": "measurement",
+      "unit": "ppm"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ10",
+      "device_class": "volatile_organic_compounds",
+      "entity_id": "sensor.aq10_compuestos_organicos_volatiles",
+      "name": "AQ10 Compuestos orgánicos volátiles",
+      "role": "measurement",
+      "unit": "μg/m³"
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO1",
+      "device_class": "smoke",
+      "entity_id": "binary_sensor.co1",
+      "name": "CO1",
+      "role": "status",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO1",
+      "device_class": null,
+      "entity_id": "binary_sensor.co1_autodiagnostico",
+      "name": "CO1 Autodiagnóstico",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO1",
+      "device_class": "problem",
+      "entity_id": "binary_sensor.co1_problema",
+      "name": "CO1 Problema",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO1",
+      "device_class": null,
+      "entity_id": "binary_sensor.co1_silenciado",
+      "name": "CO1 Silenciado",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO1",
+      "device_class": null,
+      "entity_id": "binary_sensor.co1_interconectable",
+      "name": "CO1 Interconectable",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO1",
+      "device_class": "battery",
+      "entity_id": "sensor.co1_bateria",
+      "name": "CO1 Batería",
+      "role": "diagnostic",
+      "unit": "%"
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO1",
+      "device_class": "temperature",
+      "entity_id": "sensor.co1_temperatura",
+      "name": "CO1 Temperatura",
+      "role": "measurement",
+      "unit": "°C"
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO1",
+      "device_class": "carbon_monoxide",
+      "entity_id": "sensor.co1_monoxido_de_carbono",
+      "name": "CO1 Monóxido de carbono",
+      "role": "measurement",
+      "unit": "ppm"
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO2",
+      "device_class": "smoke",
+      "entity_id": "binary_sensor.co2",
+      "name": "CO2",
+      "role": "status",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO2",
+      "device_class": null,
+      "entity_id": "binary_sensor.co2_autodiagnostico",
+      "name": "CO2 Autodiagnóstico",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO2",
+      "device_class": "problem",
+      "entity_id": "binary_sensor.co2_problema",
+      "name": "CO2 Problema",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO2",
+      "device_class": null,
+      "entity_id": "binary_sensor.co2_silenciado",
+      "name": "CO2 Silenciado",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO2",
+      "device_class": null,
+      "entity_id": "binary_sensor.co2_interconectable",
+      "name": "CO2 Interconectable",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO2",
+      "device_class": "battery",
+      "entity_id": "sensor.co2_bateria",
+      "name": "CO2 Batería",
+      "role": "diagnostic",
+      "unit": "%"
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO2",
+      "device_class": "temperature",
+      "entity_id": "sensor.co2_temperatura",
+      "name": "CO2 Temperatura",
+      "role": "measurement",
+      "unit": "°C"
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO2",
+      "device_class": "carbon_monoxide",
+      "entity_id": "sensor.co2_monoxido_de_carbono",
+      "name": "CO2 Monóxido de carbono",
+      "role": "measurement",
+      "unit": "ppm"
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO3",
+      "device_class": "smoke",
+      "entity_id": "binary_sensor.co3",
+      "name": "CO3",
+      "role": "status",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO3",
+      "device_class": null,
+      "entity_id": "binary_sensor.co3_autodiagnostico",
+      "name": "CO3 Autodiagnóstico",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO3",
+      "device_class": "problem",
+      "entity_id": "binary_sensor.co3_problema",
+      "name": "CO3 Problema",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO3",
+      "device_class": null,
+      "entity_id": "binary_sensor.co3_silenciado",
+      "name": "CO3 Silenciado",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO3",
+      "device_class": null,
+      "entity_id": "binary_sensor.co3_interconectable",
+      "name": "CO3 Interconectable",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO3",
+      "device_class": "battery",
+      "entity_id": "sensor.co3_bateria",
+      "name": "CO3 Batería",
+      "role": "diagnostic",
+      "unit": "%"
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO3",
+      "device_class": "temperature",
+      "entity_id": "sensor.co3_temperatura",
+      "name": "CO3 Temperatura",
+      "role": "measurement",
+      "unit": "°C"
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO3",
+      "device_class": "carbon_monoxide",
+      "entity_id": "sensor.co3_monoxido_de_carbono",
+      "name": "CO3 Monóxido de carbono",
+      "role": "measurement",
+      "unit": "ppm"
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO4",
+      "device_class": "smoke",
+      "entity_id": "binary_sensor.co4",
+      "name": "CO4",
+      "role": "status",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO4",
+      "device_class": null,
+      "entity_id": "binary_sensor.co4_autodiagnostico",
+      "name": "CO4 Autodiagnóstico",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO4",
+      "device_class": "problem",
+      "entity_id": "binary_sensor.co4_problema",
+      "name": "CO4 Problema",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO4",
+      "device_class": null,
+      "entity_id": "binary_sensor.co4_silenciado",
+      "name": "CO4 Silenciado",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO4",
+      "device_class": null,
+      "entity_id": "binary_sensor.co4_interconectable",
+      "name": "CO4 Interconectable",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO4",
+      "device_class": "battery",
+      "entity_id": "sensor.co4_bateria",
+      "name": "CO4 Batería",
+      "role": "diagnostic",
+      "unit": "%"
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO4",
+      "device_class": "temperature",
+      "entity_id": "sensor.co4_temperatura",
+      "name": "CO4 Temperatura",
+      "role": "measurement",
+      "unit": "°C"
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO4",
+      "device_class": "carbon_monoxide",
+      "entity_id": "sensor.co4_monoxido_de_carbono",
+      "name": "CO4 Monóxido de carbono",
+      "role": "measurement",
+      "unit": "ppm"
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO5",
+      "device_class": "smoke",
+      "entity_id": "binary_sensor.co5",
+      "name": "CO5",
+      "role": "status",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO5",
+      "device_class": null,
+      "entity_id": "binary_sensor.co5_autodiagnostico",
+      "name": "CO5 Autodiagnóstico",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO5",
+      "device_class": "problem",
+      "entity_id": "binary_sensor.co5_problema",
+      "name": "CO5 Problema",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO5",
+      "device_class": null,
+      "entity_id": "binary_sensor.co5_silenciado",
+      "name": "CO5 Silenciado",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO5",
+      "device_class": null,
+      "entity_id": "binary_sensor.co5_interconectable",
+      "name": "CO5 Interconectable",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO5",
+      "device_class": "battery",
+      "entity_id": "sensor.co5_bateria",
+      "name": "CO5 Batería",
+      "role": "diagnostic",
+      "unit": "%"
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO5",
+      "device_class": "temperature",
+      "entity_id": "sensor.co5_temperatura",
+      "name": "CO5 Temperatura",
+      "role": "measurement",
+      "unit": "°C"
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO5",
+      "device_class": "carbon_monoxide",
+      "entity_id": "sensor.co5_monoxido_de_carbono",
+      "name": "CO5 Monóxido de carbono",
+      "role": "measurement",
+      "unit": "ppm"
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO6",
+      "device_class": "smoke",
+      "entity_id": "binary_sensor.co6",
+      "name": "CO6",
+      "role": "status",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO6",
+      "device_class": null,
+      "entity_id": "binary_sensor.co6_autodiagnostico",
+      "name": "CO6 Autodiagnóstico",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO6",
+      "device_class": "problem",
+      "entity_id": "binary_sensor.co6_problema",
+      "name": "CO6 Problema",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO6",
+      "device_class": null,
+      "entity_id": "binary_sensor.co6_silenciado",
+      "name": "CO6 Silenciado",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO6",
+      "device_class": null,
+      "entity_id": "binary_sensor.co6_interconectable",
+      "name": "CO6 Interconectable",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO6",
+      "device_class": "battery",
+      "entity_id": "sensor.co6_bateria",
+      "name": "CO6 Batería",
+      "role": "diagnostic",
+      "unit": "%"
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO6",
+      "device_class": "temperature",
+      "entity_id": "sensor.co6_temperatura",
+      "name": "CO6 Temperatura",
+      "role": "measurement",
+      "unit": "°C"
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO6",
+      "device_class": "carbon_monoxide",
+      "entity_id": "sensor.co6_monoxido_de_carbono",
+      "name": "CO6 Monóxido de carbono",
+      "role": "measurement",
+      "unit": "ppm"
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO7",
+      "device_class": "smoke",
+      "entity_id": "binary_sensor.co7",
+      "name": "CO7",
+      "role": "status",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO7",
+      "device_class": null,
+      "entity_id": "binary_sensor.co7_autodiagnostico",
+      "name": "CO7 Autodiagnóstico",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO7",
+      "device_class": "problem",
+      "entity_id": "binary_sensor.co7_problema",
+      "name": "CO7 Problema",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO7",
+      "device_class": null,
+      "entity_id": "binary_sensor.co7_silenciado",
+      "name": "CO7 Silenciado",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO7",
+      "device_class": null,
+      "entity_id": "binary_sensor.co7_interconectable",
+      "name": "CO7 Interconectable",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO7",
+      "device_class": "battery",
+      "entity_id": "sensor.co7_bateria",
+      "name": "CO7 Batería",
+      "role": "diagnostic",
+      "unit": "%"
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO7",
+      "device_class": "temperature",
+      "entity_id": "sensor.co7_temperatura",
+      "name": "CO7 Temperatura",
+      "role": "measurement",
+      "unit": "°C"
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO7",
+      "device_class": "carbon_monoxide",
+      "entity_id": "sensor.co7_monoxido_de_carbono",
+      "name": "CO7 Monóxido de carbono",
+      "role": "measurement",
+      "unit": "ppm"
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO8",
+      "device_class": "smoke",
+      "entity_id": "binary_sensor.co8",
+      "name": "CO8",
+      "role": "status",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO8",
+      "device_class": null,
+      "entity_id": "binary_sensor.co8_autodiagnostico",
+      "name": "CO8 Autodiagnóstico",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO8",
+      "device_class": "problem",
+      "entity_id": "binary_sensor.co8_problema",
+      "name": "CO8 Problema",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO8",
+      "device_class": null,
+      "entity_id": "binary_sensor.co8_silenciado",
+      "name": "CO8 Silenciado",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO8",
+      "device_class": null,
+      "entity_id": "binary_sensor.co8_interconectable",
+      "name": "CO8 Interconectable",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO8",
+      "device_class": "battery",
+      "entity_id": "sensor.co8_bateria",
+      "name": "CO8 Batería",
+      "role": "diagnostic",
+      "unit": "%"
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO8",
+      "device_class": "temperature",
+      "entity_id": "sensor.co8_temperatura",
+      "name": "CO8 Temperatura",
+      "role": "measurement",
+      "unit": "°C"
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO8",
+      "device_class": "carbon_monoxide",
+      "entity_id": "sensor.co8_monoxido_de_carbono",
+      "name": "CO8 Monóxido de carbono",
+      "role": "measurement",
+      "unit": "ppm"
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO9",
+      "device_class": "smoke",
+      "entity_id": "binary_sensor.co9",
+      "name": "CO9",
+      "role": "status",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO9",
+      "device_class": null,
+      "entity_id": "binary_sensor.co9_autodiagnostico",
+      "name": "CO9 Autodiagnóstico",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO9",
+      "device_class": "problem",
+      "entity_id": "binary_sensor.co9_problema",
+      "name": "CO9 Problema",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO9",
+      "device_class": null,
+      "entity_id": "binary_sensor.co9_silenciado",
+      "name": "CO9 Silenciado",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO9",
+      "device_class": null,
+      "entity_id": "binary_sensor.co9_interconectable",
+      "name": "CO9 Interconectable",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO9",
+      "device_class": "battery",
+      "entity_id": "sensor.co9_bateria",
+      "name": "CO9 Batería",
+      "role": "diagnostic",
+      "unit": "%"
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO9",
+      "device_class": "temperature",
+      "entity_id": "sensor.co9_temperatura",
+      "name": "CO9 Temperatura",
+      "role": "measurement",
+      "unit": "°C"
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO9",
+      "device_class": "carbon_monoxide",
+      "entity_id": "sensor.co9_monoxido_de_carbono",
+      "name": "CO9 Monóxido de carbono",
+      "role": "measurement",
+      "unit": "ppm"
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO10",
+      "device_class": "smoke",
+      "entity_id": "binary_sensor.co10",
+      "name": "CO10",
+      "role": "status",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO10",
+      "device_class": null,
+      "entity_id": "binary_sensor.co10_autodiagnostico",
+      "name": "CO10 Autodiagnóstico",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO10",
+      "device_class": "problem",
+      "entity_id": "binary_sensor.co10_problema",
+      "name": "CO10 Problema",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO10",
+      "device_class": null,
+      "entity_id": "binary_sensor.co10_silenciado",
+      "name": "CO10 Silenciado",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO10",
+      "device_class": null,
+      "entity_id": "binary_sensor.co10_interconectable",
+      "name": "CO10 Interconectable",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO10",
+      "device_class": "battery",
+      "entity_id": "sensor.co10_bateria",
+      "name": "CO10 Batería",
+      "role": "diagnostic",
+      "unit": "%"
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO10",
+      "device_class": "temperature",
+      "entity_id": "sensor.co10_temperatura",
+      "name": "CO10 Temperatura",
+      "role": "measurement",
+      "unit": "°C"
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO10",
+      "device_class": "carbon_monoxide",
+      "entity_id": "sensor.co10_monoxido_de_carbono",
+      "name": "CO10 Monóxido de carbono",
+      "role": "measurement",
+      "unit": "ppm"
+    },
+    {
+      "category": "illuminance",
+      "device": "L1",
+      "device_class": null,
+      "entity_id": "binary_sensor.l1",
+      "name": "L1",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "illuminance",
+      "device": "L1",
+      "device_class": "signal_strength",
+      "entity_id": "sensor.l1_rssi",
+      "name": "L1 RSSI",
+      "role": "diagnostic",
+      "unit": "dBm"
+    },
+    {
+      "category": "illuminance",
+      "device": "L1",
+      "device_class": null,
+      "entity_id": "sensor.l1_lqi",
+      "name": "L1",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "illuminance",
+      "device": "L1",
+      "device_class": "battery",
+      "entity_id": "sensor.l1_bateria",
+      "name": "L1 Batería",
+      "role": "diagnostic",
+      "unit": "%"
+    },
+    {
+      "category": "illuminance",
+      "device": "L1",
+      "device_class": "temperature",
+      "entity_id": "sensor.l1_temperatura",
+      "name": "L1 Temperatura",
+      "role": "unverified_measurement",
+      "unit": "°C"
+    },
+    {
+      "category": "illuminance",
+      "device": "L1",
+      "device_class": "humidity",
+      "entity_id": "sensor.l1_humedad",
+      "name": "L1 Humedad",
+      "role": "unverified_measurement",
+      "unit": "%"
+    },
+    {
+      "category": "illuminance",
+      "device": "L1",
+      "device_class": "illuminance",
+      "entity_id": "sensor.l1_iluminancia",
+      "name": "L1 Iluminancia",
+      "role": "measurement",
+      "unit": "lx"
+    },
+    {
+      "category": "illuminance",
+      "device": "L2",
+      "device_class": null,
+      "entity_id": "binary_sensor.l2",
+      "name": "L2",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "illuminance",
+      "device": "L2",
+      "device_class": "signal_strength",
+      "entity_id": "sensor.l2_rssi",
+      "name": "L2 RSSI",
+      "role": "diagnostic",
+      "unit": "dBm"
+    },
+    {
+      "category": "illuminance",
+      "device": "L2",
+      "device_class": "battery",
+      "entity_id": "sensor.l2_bateria",
+      "name": "L2 Batería",
+      "role": "diagnostic",
+      "unit": "%"
+    },
+    {
+      "category": "illuminance",
+      "device": "L2",
+      "device_class": "temperature",
+      "entity_id": "sensor.l2_temperatura",
+      "name": "L2 Temperatura",
+      "role": "unverified_measurement",
+      "unit": "°C"
+    },
+    {
+      "category": "illuminance",
+      "device": "L2",
+      "device_class": "humidity",
+      "entity_id": "sensor.l2_humedad",
+      "name": "L2 Humedad",
+      "role": "unverified_measurement",
+      "unit": "%"
+    },
+    {
+      "category": "illuminance",
+      "device": "L2",
+      "device_class": "illuminance",
+      "entity_id": "sensor.l2_iluminancia",
+      "name": "L2 Iluminancia",
+      "role": "measurement",
+      "unit": "lx"
+    },
+    {
+      "category": "illuminance",
+      "device": "L3",
+      "device_class": null,
+      "entity_id": "binary_sensor.l3",
+      "name": "L3",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "illuminance",
+      "device": "L3",
+      "device_class": "signal_strength",
+      "entity_id": "sensor.l3_rssi",
+      "name": "L3 RSSI",
+      "role": "diagnostic",
+      "unit": "dBm"
+    },
+    {
+      "category": "illuminance",
+      "device": "L3",
+      "device_class": null,
+      "entity_id": "sensor.l3_lqi",
+      "name": "L3 LQI",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "illuminance",
+      "device": "L3",
+      "device_class": "battery",
+      "entity_id": "sensor.l3_bateria",
+      "name": "L3 Batería",
+      "role": "diagnostic",
+      "unit": "%"
+    },
+    {
+      "category": "illuminance",
+      "device": "L3",
+      "device_class": "temperature",
+      "entity_id": "sensor.l3_temperatura",
+      "name": "L3 Temperatura",
+      "role": "unverified_measurement",
+      "unit": "°C"
+    },
+    {
+      "category": "illuminance",
+      "device": "L3",
+      "device_class": "humidity",
+      "entity_id": "sensor.l3_humedad",
+      "name": "L3 Humedad",
+      "role": "unverified_measurement",
+      "unit": "%"
+    },
+    {
+      "category": "illuminance",
+      "device": "L3",
+      "device_class": "illuminance",
+      "entity_id": "sensor.l3_iluminancia",
+      "name": "L3 Iluminancia",
+      "role": "measurement",
+      "unit": "lx"
+    },
+    {
+      "category": "illuminance",
+      "device": "L4",
+      "device_class": null,
+      "entity_id": "binary_sensor.l4",
+      "name": "L4",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "illuminance",
+      "device": "L4",
+      "device_class": "signal_strength",
+      "entity_id": "sensor.l4_rssi",
+      "name": "L4 RSSI",
+      "role": "diagnostic",
+      "unit": "dBm"
+    },
+    {
+      "category": "illuminance",
+      "device": "L4",
+      "device_class": "battery",
+      "entity_id": "sensor.l4_bateria",
+      "name": "L4 Batería",
+      "role": "diagnostic",
+      "unit": "%"
+    },
+    {
+      "category": "illuminance",
+      "device": "L4",
+      "device_class": "temperature",
+      "entity_id": "sensor.l4_temperatura",
+      "name": "L4 Temperatura",
+      "role": "unverified_measurement",
+      "unit": "°C"
+    },
+    {
+      "category": "illuminance",
+      "device": "L4",
+      "device_class": "humidity",
+      "entity_id": "sensor.l4_humedad",
+      "name": "L4 Humedad",
+      "role": "unverified_measurement",
+      "unit": "%"
+    },
+    {
+      "category": "illuminance",
+      "device": "L4",
+      "device_class": "illuminance",
+      "entity_id": "sensor.l4_iluminancia",
+      "name": "L4 Iluminancia",
+      "role": "measurement",
+      "unit": "lx"
+    },
+    {
+      "category": "occupancy",
+      "device": "HP1",
+      "device_class": "occupancy",
+      "entity_id": "binary_sensor.hp1",
+      "name": "HP1",
+      "role": "status",
+      "unit": null
+    },
+    {
+      "category": "occupancy",
+      "device": "HP1",
+      "device_class": "signal_strength",
+      "entity_id": "sensor.hp1_rssi",
+      "name": "HP1 RSSI",
+      "role": "diagnostic",
+      "unit": "dBm"
+    },
+    {
+      "category": "occupancy",
+      "device": "HP1",
+      "device_class": "enum",
+      "entity_id": "sensor.hp1_ultimo_estado_de_iluminacion",
+      "name": "HP1 Último estado de iluminación",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "opening",
+      "device": "WS1",
+      "device_class": "opening",
+      "entity_id": "binary_sensor.ws1",
+      "name": "WS1",
+      "role": "status",
+      "unit": null
+    },
+    {
+      "category": "opening",
+      "device": "WS1",
+      "device_class": "tamper",
+      "entity_id": "binary_sensor.ws1_manipulacion",
+      "name": "WS1 Manipulación",
+      "role": "diagnostic",
+      "unit": null
+    },
+    {
+      "category": "opening",
+      "device": "WS1",
+      "device_class": "battery",
+      "entity_id": "sensor.ws1_bateria",
+      "name": "WS1 Batería",
+      "role": "diagnostic",
+      "unit": "%"
+    },
+    {
+      "category": "router",
+      "device": "Router",
+      "entity_id": "sensor.laboratorio_tp_link_router_lte_total_statistics",
+      "name": "lte_total_statistics",
+      "role": "diagnostic",
+      "unit": "B"
+    },
+    {
+      "category": "router",
+      "device": "Router",
+      "entity_id": "sensor.laboratorio_tp_link_router_lte_current_rx_speed",
+      "name": "lte_current_rx_speed",
+      "role": "diagnostic",
+      "unit": "B/s"
+    },
+    {
+      "category": "router",
+      "device": "Router",
+      "entity_id": "sensor.laboratorio_tp_link_router_lte_current_tx_speed",
+      "name": "lte_current_tx_speed",
+      "role": "diagnostic",
+      "unit": "B/s"
+    },
+    {
+      "category": "router",
+      "device": "Router",
+      "entity_id": "sensor.laboratorio_tp_link_router_lte_isp_name",
+      "name": "lte_isp_name",
+      "role": "diagnostic",
+      "unit": ""
+    },
+    {
+      "category": "router",
+      "device": "Router",
+      "entity_id": "sensor.laboratorio_tp_link_router_lte_network_type_info",
+      "name": "lte_network_type_info",
+      "role": "diagnostic",
+      "unit": ""
+    },
+    {
+      "category": "router",
+      "device": "Router",
+      "entity_id": "sensor.laboratorio_tp_link_router_connection_type",
+      "name": "connection_type",
+      "role": "diagnostic",
+      "unit": ""
+    },
+    {
+      "category": "router",
+      "device": "Router",
+      "entity_id": "sensor.laboratorio_tp_link_router_lte_signal_level",
+      "name": "lte_signal_level",
+      "role": "diagnostic",
+      "unit": "%"
+    },
+    {
+      "category": "router",
+      "device": "Router",
+      "entity_id": "sensor.laboratorio_tp_link_router_active_bands",
+      "name": "active_bands",
+      "role": "diagnostic",
+      "unit": ""
+    },
+    {
+      "category": "router",
+      "device": "Router",
+      "entity_id": "sensor.laboratorio_tp_link_router_lte_rsrp",
+      "name": "lte_rsrp",
+      "role": "diagnostic",
+      "unit": "dBm"
+    },
+    {
+      "category": "router",
+      "device": "Router",
+      "entity_id": "sensor.laboratorio_tp_link_router_lte_rsrq",
+      "name": "lte_rsrq",
+      "role": "diagnostic",
+      "unit": "dB"
+    },
+    {
+      "category": "router",
+      "device": "Router",
+      "entity_id": "sensor.laboratorio_tp_link_router_lte_snr",
+      "name": "lte_snr",
+      "role": "diagnostic",
+      "unit": "dB"
+    },
+    {
+      "category": "router",
+      "device": "Router",
+      "entity_id": "sensor.laboratorio_tp_link_router_total_clients",
+      "name": "total_clients",
+      "role": "diagnostic",
+      "unit": ""
+    },
+    {
+      "category": "router",
+      "device": "Router",
+      "entity_id": "sensor.laboratorio_tp_link_router_total_wired_clients",
+      "name": "total_wired_clients",
+      "role": "diagnostic",
+      "unit": ""
+    },
+    {
+      "category": "router",
+      "device": "Router",
+      "entity_id": "sensor.laboratorio_tp_link_router_total_main_wifi_clients",
+      "name": "total_main_wifi_clients",
+      "role": "diagnostic",
+      "unit": ""
+    },
+    {
+      "category": "router",
+      "device": "Router",
+      "entity_id": "sensor.laboratorio_tp_link_router_total_guest_wifi_clients",
+      "name": "total_guest_wifi_clients",
+      "role": "diagnostic",
+      "unit": ""
+    },
+    {
+      "category": "router",
+      "device": "Router",
+      "entity_id": "sensor.laboratorio_tp_link_router_lte_sim_status_info",
+      "name": "lte_sim_status_info",
+      "role": "diagnostic",
+      "unit": ""
+    },
+    {
+      "category": "router",
+      "device": "Router",
+      "entity_id": "sensor.laboratorio_tp_link_router_lte_anchor_e_arfcn",
+      "name": "lte_anchor_e_arfcn",
+      "role": "diagnostic",
+      "unit": ""
+    }
+  ],
+  "schema_version": 1
+}
