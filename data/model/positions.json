@@ -3,211 +3,221 @@
   "model": "IMIS_Lab_model.glb",
   "positions": {
     "AQ1": {
-      "verified": false,
+      "verified": true,
       "x": -1.099,
       "y": 0.85,
       "z": -0.081
     },
     "AQ10": {
-      "verified": false,
+      "verified": true,
       "x": 2.419,
       "y": 0.85,
       "z": 0.231
     },
     "AQ2": {
-      "verified": false,
+      "verified": true,
       "x": -0.648,
       "y": 0.85,
       "z": -0.081
     },
     "AQ3": {
-      "verified": false,
+      "verified": true,
       "x": 1.967,
       "y": 0.85,
       "z": -0.081
     },
     "AQ4": {
-      "verified": false,
+      "verified": true,
       "x": 2.419,
       "y": 0.85,
       "z": -0.081
     },
     "AQ5": {
-      "verified": false,
-      "x": 4.471,
+      "verified": true,
+      "x": 4.861,
       "y": 0.85,
-      "z": 0.003
+      "z": -0.081
     },
     "AQ6": {
-      "verified": false,
-      "x": 4.694,
+      "verified": true,
+      "x": 5.312,
       "y": 0.85,
-      "z": 0.063
+      "z": -0.081
     },
     "AQ7": {
-      "verified": false,
+      "verified": true,
       "x": -2.743,
       "y": 0.85,
       "z": -0.255
     },
     "AQ8": {
-      "verified": false,
+      "verified": true,
       "x": -2.28,
       "y": 0.85,
       "z": -0.255
     },
     "AQ9": {
-      "verified": false,
+      "verified": true,
       "x": 1.967,
       "y": 0.85,
       "z": 0.231
     },
     "CO1": {
-      "verified": false,
-      "x": -0.684,
+      "verified": true,
+      "x": -1.227,
       "y": 1.15,
-      "z": 1.134
+      "z": -0.509
     },
     "CO10": {
-      "verified": false,
-      "x": -7.534,
+      "verified": true,
+      "x": -8.108,
       "y": 1.15,
-      "z": -0.671
+      "z": -0.693
     },
     "CO2": {
-      "verified": false,
+      "verified": true,
       "x": 1.146,
       "y": 1.15,
       "z": 2.5
     },
     "CO3": {
-      "verified": false,
+      "verified": true,
       "x": 4.201,
       "y": 1.15,
       "z": 2.407
     },
     "CO4": {
-      "verified": false,
+      "verified": true,
       "x": 7.765,
       "y": 1.15,
       "z": 2.523
     },
     "CO5": {
-      "verified": false,
+      "verified": true,
       "x": 7.534,
       "y": 1.15,
       "z": -1.713
     },
     "CO6": {
-      "verified": false,
+      "verified": true,
       "x": 2.477,
       "y": 1.15,
       "z": -3.067
     },
     "CO7": {
-      "verified": false,
+      "verified": true,
       "x": -3.657,
       "y": 1.15,
       "z": -2.847
     },
     "CO8": {
-      "verified": false,
+      "verified": true,
       "x": -7.302,
       "y": 1.15,
       "z": -2.546
     },
     "CO9": {
-      "verified": false,
-      "x": -5.867,
+      "verified": true,
+      "x": -6.243,
       "y": 1.15,
-      "z": 2.257
+      "z": 2.831
     },
-    "HP1": null,
+    "HP1": {
+      "verified": true,
+      "x": 3.944,
+      "y": 1.0,
+      "z": -0.508
+    },
     "L1": {
-      "verified": false,
-      "x": -0.498,
+      "verified": true,
+      "x": -1.331,
       "y": 0.85,
-      "z": 0.35
+      "z": -0.671
     },
     "L2": {
-      "verified": false,
+      "verified": true,
       "x": 1.967,
       "y": 0.85,
       "z": -0.243
     },
     "L3": {
-      "verified": false,
+      "verified": true,
       "x": 4.861,
       "y": 0.85,
       "z": -0.243
     },
     "L4": {
-      "verified": false,
+      "verified": true,
       "x": 1.967,
       "y": 0.85,
       "z": 0.069
     },
     "T1": {
-      "verified": false,
-      "x": -0.684,
+      "verified": true,
+      "x": -0.679,
       "y": 1.15,
-      "z": 1.37
+      "z": 1.363
     },
     "T10": {
-      "verified": false,
-      "x": -7.638,
+      "verified": true,
+      "x": -8.028,
       "y": 1.15,
-      "z": -0.671
+      "z": -0.23
     },
     "T2": {
-      "verified": false,
+      "verified": true,
       "x": 1.042,
       "y": 1.15,
       "z": 2.5
     },
     "T3": {
-      "verified": false,
-      "x": 2.815,
+      "verified": true,
+      "x": 3.159,
       "y": 1.15,
-      "z": 2.63
+      "z": 2.703
     },
     "T4": {
-      "verified": false,
+      "verified": true,
       "x": 7.661,
       "y": 1.15,
       "z": 2.523
     },
     "T5": {
-      "verified": false,
+      "verified": true,
       "x": 7.43,
       "y": 1.15,
       "z": -1.713
     },
     "T6": {
-      "verified": false,
+      "verified": true,
       "x": 2.127,
       "y": 1.15,
       "z": -2.691
     },
     "T7": {
-      "verified": false,
+      "verified": true,
       "x": -3.761,
       "y": 1.15,
       "z": -2.847
     },
     "T8": {
-      "verified": false,
+      "verified": true,
       "x": -7.407,
       "y": 1.15,
       "z": -2.546
     },
     "T9": {
-      "verified": false,
-      "x": -5.892,
+      "verified": true,
+      "x": -5.928,
       "y": 1.15,
-      "z": 2.902
+      "z": 2.866
     },
-    "WS1": null
+    "WS1": {
+      "verified": true,
+      "x": 4.629,
+      "y": 1.0,
+      "z": 0.288
+    }
   },
   "schema_version": 1
 }

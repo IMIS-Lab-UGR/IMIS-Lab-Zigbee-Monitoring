@@ -617,10 +617,10 @@
     "sha256": "4ee52618b0f562e9a8eb56884fc270aa0b0cb42cd86b003c7d0aa9204da5e809"
   },
   "layout": {
-    "bytes": 3475,
-    "git_blob_sha": "f106f0d5b0d96824355f02b365c7a85778955c36",
+    "bytes": 3604,
+    "git_blob_sha": "1b708d1e9ef599698635dc26214e4e5d2ab1bb6e",
     "path": "model/positions.json",
-    "sha256": "f2e75d1fec50784dfad83b2ae2e3ef55e6b54f30a277f8f86aa1049ccec1b0a9"
+    "sha256": "a612a38bbe122e51e5abfd5d81b2d4e5a0c7773df79413a0e6c85a4cdc835ddc"
   },
   "schema_version": 1,
   "source": "Home Assistant Recorder",
