@@ -606,15 +606,15 @@
       "status": "ok"
     }
   },
-  "entity_count": 219,
+  "entity_count": 249,
   "latest": {
-    "bytes": 62166,
-    "generated_at_utc": "2026-12-30T00:15:34.698745Z",
-    "git_blob_sha": "5bad92b9ef9165f0f531ea6453fe38133e09e4f9",
+    "bytes": 70719,
+    "generated_at_utc": "2026-12-30T10:29:10.061978Z",
+    "git_blob_sha": "11862a4f059119c15dc50abf939091d78bf367e9",
     "path": "latest.json",
-    "present_count": 219,
+    "present_count": 249,
     "schedule_day_utc": "2026-12-30",
-    "sha256": "373371d71949d5838c4850fba8b8483916bbcf4488a949a8b0914b0d4a75932e"
+    "sha256": "4ee52618b0f562e9a8eb56884fc270aa0b0cb42cd86b003c7d0aa9204da5e809"
   },
   "layout": {
     "bytes": 3475,
@@ -625,5 +625,5 @@
   "schema_version": 1,
   "source": "Home Assistant Recorder",
   "timezone": "UTC",
-  "updated_at_utc": "2026-12-30T08:56:39.352082Z"
+  "updated_at_utc": "2026-12-30T10:29:10.084810Z"
 }

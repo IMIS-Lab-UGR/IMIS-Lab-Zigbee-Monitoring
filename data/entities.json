@@ -29,6 +29,15 @@
     },
     {
       "category": "temperature_humidity",
+      "device": "T1",
+      "device_class": "signal_strength",
+      "entity_id": "sensor.t1_rssi",
+      "name": "T1 RSSI",
+      "role": "diagnostic",
+      "unit": "dBm"
+    },
+    {
+      "category": "temperature_humidity",
       "device": "T2",
       "device_class": "battery",
       "entity_id": "sensor.ewelink_snzb_02p_bateria",
@@ -53,6 +62,15 @@
       "name": "T2 Humedad",
       "role": "measurement",
       "unit": "%"
+    },
+    {
+      "category": "temperature_humidity",
+      "device": "T2",
+      "device_class": "signal_strength",
+      "entity_id": "sensor.t2_rssi",
+      "name": "T2 RSSI",
+      "role": "diagnostic",
+      "unit": "dBm"
     },
     {
       "category": "temperature_humidity",
@@ -83,6 +101,15 @@
     },
     {
       "category": "temperature_humidity",
+      "device": "T3",
+      "device_class": "signal_strength",
+      "entity_id": "sensor.t3_rssi",
+      "name": "T3 RSSI",
+      "role": "diagnostic",
+      "unit": "dBm"
+    },
+    {
+      "category": "temperature_humidity",
       "device": "T4",
       "device_class": "battery",
       "entity_id": "sensor.t4_bateria",
@@ -107,6 +134,15 @@
       "name": "T4 Humedad",
       "role": "measurement",
       "unit": "%"
+    },
+    {
+      "category": "temperature_humidity",
+      "device": "T4",
+      "device_class": "signal_strength",
+      "entity_id": "sensor.t4_rssi",
+      "name": "T4 RSSI",
+      "role": "diagnostic",
+      "unit": "dBm"
     },
     {
       "category": "temperature_humidity",
@@ -137,6 +173,15 @@
     },
     {
       "category": "temperature_humidity",
+      "device": "T5",
+      "device_class": "signal_strength",
+      "entity_id": "sensor.t5_rssi",
+      "name": "T5 RSSI",
+      "role": "diagnostic",
+      "unit": "dBm"
+    },
+    {
+      "category": "temperature_humidity",
       "device": "T6",
       "device_class": "battery",
       "entity_id": "sensor.t6_bateria",
@@ -161,6 +206,15 @@
       "name": "T6 Humedad",
       "role": "measurement",
       "unit": "%"
+    },
+    {
+      "category": "temperature_humidity",
+      "device": "T6",
+      "device_class": "signal_strength",
+      "entity_id": "sensor.t6_rssi",
+      "name": "T6 RSSI",
+      "role": "diagnostic",
+      "unit": "dBm"
     },
     {
       "category": "temperature_humidity",
@@ -191,6 +245,15 @@
     },
     {
       "category": "temperature_humidity",
+      "device": "T7",
+      "device_class": "signal_strength",
+      "entity_id": "sensor.t7_rssi",
+      "name": "T7 RSSI",
+      "role": "diagnostic",
+      "unit": "dBm"
+    },
+    {
+      "category": "temperature_humidity",
       "device": "T8",
       "device_class": "battery",
       "entity_id": "sensor.t8_bateria",
@@ -215,6 +278,15 @@
       "name": "T8 Humedad",
       "role": "measurement",
       "unit": "%"
+    },
+    {
+      "category": "temperature_humidity",
+      "device": "T8",
+      "device_class": "signal_strength",
+      "entity_id": "sensor.t8_rssi",
+      "name": "T8 RSSI",
+      "role": "diagnostic",
+      "unit": "dBm"
     },
     {
       "category": "temperature_humidity",
@@ -245,6 +317,15 @@
     },
     {
       "category": "temperature_humidity",
+      "device": "T9",
+      "device_class": "signal_strength",
+      "entity_id": "sensor.t9_rssi",
+      "name": "T9 RSSI",
+      "role": "diagnostic",
+      "unit": "dBm"
+    },
+    {
+      "category": "temperature_humidity",
       "device": "T10",
       "device_class": "battery",
       "entity_id": "sensor.t10_bateria",
@@ -269,6 +350,15 @@
       "name": "T10 Humedad",
       "role": "measurement",
       "unit": "%"
+    },
+    {
+      "category": "temperature_humidity",
+      "device": "T10",
+      "device_class": "signal_strength",
+      "entity_id": "sensor.t10_rssi",
+      "name": "T10 RSSI",
+      "role": "diagnostic",
+      "unit": "dBm"
     },
     {
       "category": "air_quality",
@@ -326,6 +416,15 @@
     },
     {
       "category": "air_quality",
+      "device": "AQ1",
+      "device_class": "signal_strength",
+      "entity_id": "sensor.aq1_rssi",
+      "name": "AQ1 RSSI",
+      "role": "diagnostic",
+      "unit": "dBm"
+    },
+    {
+      "category": "air_quality",
       "device": "AQ2",
       "device_class": "temperature",
       "entity_id": "sensor.aq2_temperatura",
@@ -377,6 +476,15 @@
       "name": "AQ2 Compuestos orgánicos volátiles",
       "role": "measurement",
       "unit": "μg/m³"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ2",
+      "device_class": "signal_strength",
+      "entity_id": "sensor.aq2_rssi",
+      "name": "AQ2 RSSI",
+      "role": "diagnostic",
+      "unit": "dBm"
     },
     {
       "category": "air_quality",
@@ -434,6 +542,15 @@
     },
     {
       "category": "air_quality",
+      "device": "AQ3",
+      "device_class": "signal_strength",
+      "entity_id": "sensor.aq3_rssi",
+      "name": "AQ3 RSSI",
+      "role": "diagnostic",
+      "unit": "dBm"
+    },
+    {
+      "category": "air_quality",
       "device": "AQ4",
       "device_class": "temperature",
       "entity_id": "sensor.aq4_temperatura",
@@ -485,6 +602,15 @@
       "name": "AQ4 Compuestos orgánicos volátiles",
       "role": "measurement",
       "unit": "μg/m³"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ4",
+      "device_class": "signal_strength",
+      "entity_id": "sensor.aq4_rssi",
+      "name": "AQ4 RSSI",
+      "role": "diagnostic",
+      "unit": "dBm"
     },
     {
       "category": "air_quality",
@@ -542,6 +668,15 @@
     },
     {
       "category": "air_quality",
+      "device": "AQ5",
+      "device_class": "signal_strength",
+      "entity_id": "sensor.aq5_rssi",
+      "name": "AQ5 RSSI",
+      "role": "diagnostic",
+      "unit": "dBm"
+    },
+    {
+      "category": "air_quality",
       "device": "AQ6",
       "device_class": "temperature",
       "entity_id": "sensor.aq6_temperatura",
@@ -593,6 +728,15 @@
       "name": "AQ6 Compuestos orgánicos volátiles",
       "role": "measurement",
       "unit": "μg/m³"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ6",
+      "device_class": "signal_strength",
+      "entity_id": "sensor.aq6_rssi",
+      "name": "AQ6 RSSI",
+      "role": "diagnostic",
+      "unit": "dBm"
     },
     {
       "category": "air_quality",
@@ -650,6 +794,15 @@
     },
     {
       "category": "air_quality",
+      "device": "AQ7",
+      "device_class": "signal_strength",
+      "entity_id": "sensor.aq7_rssi",
+      "name": "AQ7 RSSI",
+      "role": "diagnostic",
+      "unit": "dBm"
+    },
+    {
+      "category": "air_quality",
       "device": "AQ8",
       "device_class": "temperature",
       "entity_id": "sensor.aq8_temperatura",
@@ -701,6 +854,15 @@
       "name": "AQ8 Compuestos orgánicos volátiles",
       "role": "measurement",
       "unit": "μg/m³"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ8",
+      "device_class": "signal_strength",
+      "entity_id": "sensor.aq8_rssi",
+      "name": "AQ8 RSSI",
+      "role": "diagnostic",
+      "unit": "dBm"
     },
     {
       "category": "air_quality",
@@ -758,6 +920,15 @@
     },
     {
       "category": "air_quality",
+      "device": "AQ9",
+      "device_class": "signal_strength",
+      "entity_id": "sensor.aq9_rssi",
+      "name": "AQ9 RSSI",
+      "role": "diagnostic",
+      "unit": "dBm"
+    },
+    {
+      "category": "air_quality",
       "device": "AQ10",
       "device_class": "temperature",
       "entity_id": "sensor.aq10_temperatura",
@@ -809,6 +980,15 @@
       "name": "AQ10 Compuestos orgánicos volátiles",
       "role": "measurement",
       "unit": "μg/m³"
+    },
+    {
+      "category": "air_quality",
+      "device": "AQ10",
+      "device_class": "signal_strength",
+      "entity_id": "sensor.aq10_rssi",
+      "name": "AQ10 RSSI",
+      "role": "diagnostic",
+      "unit": "dBm"
     },
     {
       "category": "carbon_monoxide",
@@ -884,6 +1064,15 @@
     },
     {
       "category": "carbon_monoxide",
+      "device": "CO1",
+      "device_class": "signal_strength",
+      "entity_id": "sensor.co1_rssi",
+      "name": "CO1 RSSI",
+      "role": "diagnostic",
+      "unit": "dBm"
+    },
+    {
+      "category": "carbon_monoxide",
       "device": "CO2",
       "device_class": "smoke",
       "entity_id": "binary_sensor.co2",
@@ -953,6 +1142,15 @@
       "name": "CO2 Monóxido de carbono",
       "role": "measurement",
       "unit": "ppm"
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO2",
+      "device_class": "signal_strength",
+      "entity_id": "sensor.co2_rssi",
+      "name": "CO2 RSSI",
+      "role": "diagnostic",
+      "unit": "dBm"
     },
     {
       "category": "carbon_monoxide",
@@ -1028,6 +1226,15 @@
     },
     {
       "category": "carbon_monoxide",
+      "device": "CO3",
+      "device_class": "signal_strength",
+      "entity_id": "sensor.co3_rssi",
+      "name": "CO3 RSSI",
+      "role": "diagnostic",
+      "unit": "dBm"
+    },
+    {
+      "category": "carbon_monoxide",
       "device": "CO4",
       "device_class": "smoke",
       "entity_id": "binary_sensor.co4",
@@ -1097,6 +1304,15 @@
       "name": "CO4 Monóxido de carbono",
       "role": "measurement",
       "unit": "ppm"
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO4",
+      "device_class": "signal_strength",
+      "entity_id": "sensor.co4_rssi",
+      "name": "CO4 RSSI",
+      "role": "diagnostic",
+      "unit": "dBm"
     },
     {
       "category": "carbon_monoxide",
@@ -1172,6 +1388,15 @@
     },
     {
       "category": "carbon_monoxide",
+      "device": "CO5",
+      "device_class": "signal_strength",
+      "entity_id": "sensor.co5_rssi",
+      "name": "CO5 RSSI",
+      "role": "diagnostic",
+      "unit": "dBm"
+    },
+    {
+      "category": "carbon_monoxide",
       "device": "CO6",
       "device_class": "smoke",
       "entity_id": "binary_sensor.co6",
@@ -1241,6 +1466,15 @@
       "name": "CO6 Monóxido de carbono",
       "role": "measurement",
       "unit": "ppm"
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO6",
+      "device_class": "signal_strength",
+      "entity_id": "sensor.co6_rssi",
+      "name": "CO6 RSSI",
+      "role": "diagnostic",
+      "unit": "dBm"
     },
     {
       "category": "carbon_monoxide",
@@ -1316,6 +1550,15 @@
     },
     {
       "category": "carbon_monoxide",
+      "device": "CO7",
+      "device_class": "signal_strength",
+      "entity_id": "sensor.co7_rssi",
+      "name": "CO7 RSSI",
+      "role": "diagnostic",
+      "unit": "dBm"
+    },
+    {
+      "category": "carbon_monoxide",
       "device": "CO8",
       "device_class": "smoke",
       "entity_id": "binary_sensor.co8",
@@ -1385,6 +1628,15 @@
       "name": "CO8 Monóxido de carbono",
       "role": "measurement",
       "unit": "ppm"
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO8",
+      "device_class": "signal_strength",
+      "entity_id": "sensor.co8_rssi",
+      "name": "CO8 RSSI",
+      "role": "diagnostic",
+      "unit": "dBm"
     },
     {
       "category": "carbon_monoxide",
@@ -1460,6 +1712,15 @@
     },
     {
       "category": "carbon_monoxide",
+      "device": "CO9",
+      "device_class": "signal_strength",
+      "entity_id": "sensor.co9_rssi",
+      "name": "CO9 RSSI",
+      "role": "diagnostic",
+      "unit": "dBm"
+    },
+    {
+      "category": "carbon_monoxide",
       "device": "CO10",
       "device_class": "smoke",
       "entity_id": "binary_sensor.co10",
@@ -1529,6 +1790,15 @@
       "name": "CO10 Monóxido de carbono",
       "role": "measurement",
       "unit": "ppm"
+    },
+    {
+      "category": "carbon_monoxide",
+      "device": "CO10",
+      "device_class": "signal_strength",
+      "entity_id": "sensor.co10_rssi",
+      "name": "CO10 RSSI",
+      "role": "diagnostic",
+      "unit": "dBm"
     },
     {
       "category": "illuminance",
