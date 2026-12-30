@@ -588,17 +588,33 @@
       "rows": 259751,
       "sha256": "af0a197c631b379d055407cdaa76f789a00253768e5929ba0dd97d6bd45b6f60",
       "status": "ok"
+    },
+    "2026-12-29": {
+      "bytes": 3030005,
+      "date_utc": "2026-12-29",
+      "entities_with_records": 219,
+      "entities_without_records": [],
+      "exported_at_utc": "2026-12-30T00:16:51.803213Z",
+      "git_blob_sha": "633a0b6098a253d123a6c933776924d3c6112656",
+      "path": "history/2026/12/2026-12-29.csv.gz",
+      "quality_counts": {
+        "recorded": 261719,
+        "unknown": 9
+      },
+      "rows": 261728,
+      "sha256": "4c10d907ce2e5fd8ef355e19d46783a95a2ca1e82e49367bff0892236a20860d",
+      "status": "ok"
     }
   },
   "entity_count": 219,
   "latest": {
-    "bytes": 62169,
-    "generated_at_utc": "2026-12-29T09:08:35.674341Z",
-    "git_blob_sha": "d6a9046882d2451a12b5d248cb95518246176d11",
+    "bytes": 62166,
+    "generated_at_utc": "2026-12-30T00:15:34.698745Z",
+    "git_blob_sha": "5bad92b9ef9165f0f531ea6453fe38133e09e4f9",
     "path": "latest.json",
     "present_count": 219,
-    "schedule_day_utc": "2026-12-29",
-    "sha256": "d9dfbae6da9e7f94adaf26ec212f5e0cb202bd2dee73df0bbdd29918f4908e50"
+    "schedule_day_utc": "2026-12-30",
+    "sha256": "373371d71949d5838c4850fba8b8483916bbcf4488a949a8b0914b0d4a75932e"
   },
   "layout": {
     "bytes": 3475,
@@ -609,5 +625,5 @@
   "schema_version": 1,
   "source": "Home Assistant Recorder",
   "timezone": "UTC",
-  "updated_at_utc": "2026-12-29T11:58:09.782407Z"
+  "updated_at_utc": "2026-12-30T08:56:39.352082Z"
 }
