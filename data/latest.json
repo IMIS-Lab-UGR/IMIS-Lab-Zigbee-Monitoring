@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-30T10:29:10.061978Z",
-  "schedule_day_utc": "2026-12-30",
+  "generated_at_utc": "2026-12-31T00:15:41.958816Z",
+  "schedule_day_utc": "2026-12-31",
   "states": [
     {
       "entity_id": "binary_sensor.co1",
@@ -461,82 +461,82 @@
     },
     {
       "entity_id": "sensor.aq10_compuestos_organicos_volatiles",
-      "state": "14.0",
+      "state": "9.0",
       "attributes": {
         "unit_of_measurement": "μg/m³"
       },
-      "last_changed": "2026-12-30T10:28:55.811252+00:00",
-      "last_updated": "2026-12-30T10:28:55.811252+00:00",
+      "last_changed": "2026-12-31T00:15:35.326703+00:00",
+      "last_updated": "2026-12-31T00:15:35.326703+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq10_concentracion_de_formaldehido",
-      "state": "0.02",
+      "state": "0.01",
       "attributes": {
         "unit_of_measurement": "ppm"
       },
-      "last_changed": "2026-12-30T10:28:38.699251+00:00",
-      "last_updated": "2026-12-30T10:28:38.699251+00:00",
+      "last_changed": "2026-12-31T00:15:18.233939+00:00",
+      "last_updated": "2026-12-31T00:15:18.233939+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq10_dioxido_de_carbono",
-      "state": "423.0",
+      "state": "420.0",
       "attributes": {
         "unit_of_measurement": "ppm"
       },
-      "last_changed": "2026-12-30T10:28:55.877424+00:00",
-      "last_updated": "2026-12-30T10:28:55.877424+00:00",
+      "last_changed": "2026-12-31T00:15:35.388287+00:00",
+      "last_updated": "2026-12-31T00:15:35.388287+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq10_humedad",
-      "state": "35.0",
+      "state": "36.6",
       "attributes": {
         "unit_of_measurement": "%"
       },
-      "last_changed": "2026-12-30T10:29:02.861212+00:00",
-      "last_updated": "2026-12-30T10:29:02.861212+00:00",
+      "last_changed": "2026-12-31T00:15:23.592467+00:00",
+      "last_updated": "2026-12-31T00:15:23.592467+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq10_pm2_5",
-      "state": "8",
+      "state": "4",
       "attributes": {
         "unit_of_measurement": "μg/m³"
       },
-      "last_changed": "2026-12-30T10:28:30.394825+00:00",
-      "last_updated": "2026-12-30T10:28:30.394825+00:00",
+      "last_changed": "2026-12-31T00:14:52.880757+00:00",
+      "last_updated": "2026-12-31T00:14:52.880757+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq10_rssi",
-      "state": "-45",
+      "state": "-44",
       "attributes": {
         "unit_of_measurement": "dBm"
       },
-      "last_changed": "2026-12-30T10:23:05.668098+00:00",
-      "last_updated": "2026-12-30T10:23:05.668098+00:00",
+      "last_changed": "2026-12-31T00:14:37.442122+00:00",
+      "last_updated": "2026-12-31T00:14:37.442122+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq10_temperatura",
-      "state": "19.3",
+      "state": "19.6",
       "attributes": {
         "unit_of_measurement": "°C"
       },
-      "last_changed": "2026-12-30T10:28:55.266798+00:00",
-      "last_updated": "2026-12-30T10:28:55.266798+00:00",
+      "last_changed": "2026-12-31T00:15:31.046880+00:00",
+      "last_updated": "2026-12-31T00:15:31.046880+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq1_compuestos_organicos_volatiles",
-      "state": "11.0",
+      "state": "12.0",
       "attributes": {
         "unit_of_measurement": "μg/m³"
       },
-      "last_changed": "2026-12-30T10:29:02.881698+00:00",
-      "last_updated": "2026-12-30T10:29:02.881698+00:00",
+      "last_changed": "2026-12-31T00:15:10.857162+00:00",
+      "last_updated": "2026-12-31T00:15:10.857162+00:00",
       "quality": "recorded"
     },
     {
@@ -545,38 +545,38 @@
       "attributes": {
         "unit_of_measurement": "ppm"
       },
-      "last_changed": "2026-12-30T10:29:02.796449+00:00",
-      "last_updated": "2026-12-30T10:29:02.796449+00:00",
+      "last_changed": "2026-12-31T00:15:36.555949+00:00",
+      "last_updated": "2026-12-31T00:15:36.555949+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq1_dioxido_de_carbono",
-      "state": "413.0",
+      "state": "418.0",
       "attributes": {
         "unit_of_measurement": "ppm"
       },
-      "last_changed": "2026-12-30T10:29:02.965561+00:00",
-      "last_updated": "2026-12-30T10:29:02.965561+00:00",
+      "last_changed": "2026-12-31T00:15:36.699986+00:00",
+      "last_updated": "2026-12-31T00:15:36.699986+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq1_humedad",
-      "state": "31.6",
+      "state": "34.0",
       "attributes": {
         "unit_of_measurement": "%"
       },
-      "last_changed": "2026-12-30T10:28:51.706224+00:00",
-      "last_updated": "2026-12-30T10:28:51.706224+00:00",
+      "last_changed": "2026-12-31T00:15:24.634305+00:00",
+      "last_updated": "2026-12-31T00:15:24.634305+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq1_pm2_5",
-      "state": "172",
+      "state": "5",
       "attributes": {
         "unit_of_measurement": "μg/m³"
       },
-      "last_changed": "2026-12-30T10:29:03.032366+00:00",
-      "last_updated": "2026-12-30T10:29:03.032366+00:00",
+      "last_changed": "2026-12-31T00:15:36.773312+00:00",
+      "last_updated": "2026-12-31T00:15:36.773312+00:00",
       "quality": "recorded"
     },
     {
@@ -585,138 +585,138 @@
       "attributes": {
         "unit_of_measurement": "dBm"
       },
-      "last_changed": "2026-12-30T10:18:25.549631+00:00",
-      "last_updated": "2026-12-30T10:18:25.549631+00:00",
+      "last_changed": "2026-12-30T22:22:00.337848+00:00",
+      "last_updated": "2026-12-30T22:22:00.337848+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq1_temperatura",
-      "state": "20.7",
+      "state": "21.1",
       "attributes": {
         "unit_of_measurement": "°C"
       },
-      "last_changed": "2026-12-30T10:28:51.640610+00:00",
-      "last_updated": "2026-12-30T10:28:51.640610+00:00",
+      "last_changed": "2026-12-31T00:15:24.572831+00:00",
+      "last_updated": "2026-12-31T00:15:24.572831+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq2_compuestos_organicos_volatiles",
-      "state": "17.0",
+      "state": "13.0",
       "attributes": {
         "unit_of_measurement": "μg/m³"
       },
-      "last_changed": "2026-12-30T10:28:58.681735+00:00",
-      "last_updated": "2026-12-30T10:28:58.681735+00:00",
+      "last_changed": "2026-12-31T00:15:36.660866+00:00",
+      "last_updated": "2026-12-31T00:15:36.660866+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq2_concentracion_de_formaldehido",
-      "state": "0.04",
-      "attributes": {
-        "unit_of_measurement": "ppm"
-      },
-      "last_changed": "2026-12-30T10:28:58.612732+00:00",
-      "last_updated": "2026-12-30T10:28:58.612732+00:00",
-      "quality": "recorded"
-    },
-    {
-      "entity_id": "sensor.aq2_dioxido_de_carbono",
-      "state": "424.0",
-      "attributes": {
-        "unit_of_measurement": "ppm"
-      },
-      "last_changed": "2026-12-30T10:28:58.750203+00:00",
-      "last_updated": "2026-12-30T10:28:58.750203+00:00",
-      "quality": "recorded"
-    },
-    {
-      "entity_id": "sensor.aq2_humedad",
-      "state": "31.8",
-      "attributes": {
-        "unit_of_measurement": "%"
-      },
-      "last_changed": "2026-12-30T10:28:58.952306+00:00",
-      "last_updated": "2026-12-30T10:28:58.952306+00:00",
-      "quality": "recorded"
-    },
-    {
-      "entity_id": "sensor.aq2_pm2_5",
-      "state": "3",
-      "attributes": {
-        "unit_of_measurement": "μg/m³"
-      },
-      "last_changed": "2026-12-30T10:28:58.817523+00:00",
-      "last_updated": "2026-12-30T10:28:58.817523+00:00",
-      "quality": "recorded"
-    },
-    {
-      "entity_id": "sensor.aq2_rssi",
-      "state": "-46",
-      "attributes": {
-        "unit_of_measurement": "dBm"
-      },
-      "last_changed": "2026-12-30T10:28:55.797450+00:00",
-      "last_updated": "2026-12-30T10:28:55.797450+00:00",
-      "quality": "recorded"
-    },
-    {
-      "entity_id": "sensor.aq2_temperatura",
-      "state": "20.8",
-      "attributes": {
-        "unit_of_measurement": "°C"
-      },
-      "last_changed": "2026-12-30T10:28:58.885012+00:00",
-      "last_updated": "2026-12-30T10:28:58.885012+00:00",
-      "quality": "recorded"
-    },
-    {
-      "entity_id": "sensor.aq3_compuestos_organicos_volatiles",
-      "state": "18.0",
-      "attributes": {
-        "unit_of_measurement": "μg/m³"
-      },
-      "last_changed": "2026-12-30T10:28:47.817952+00:00",
-      "last_updated": "2026-12-30T10:28:47.817952+00:00",
-      "quality": "recorded"
-    },
-    {
-      "entity_id": "sensor.aq3_concentracion_de_formaldehido",
       "state": "0.02",
       "attributes": {
         "unit_of_measurement": "ppm"
       },
-      "last_changed": "2026-12-30T10:28:05.083806+00:00",
-      "last_updated": "2026-12-30T10:28:05.083806+00:00",
+      "last_changed": "2026-12-31T00:15:36.591948+00:00",
+      "last_updated": "2026-12-31T00:15:36.591948+00:00",
+      "quality": "recorded"
+    },
+    {
+      "entity_id": "sensor.aq2_dioxido_de_carbono",
+      "state": "416.0",
+      "attributes": {
+        "unit_of_measurement": "ppm"
+      },
+      "last_changed": "2026-12-31T00:15:36.732643+00:00",
+      "last_updated": "2026-12-31T00:15:36.732643+00:00",
+      "quality": "recorded"
+    },
+    {
+      "entity_id": "sensor.aq2_humedad",
+      "state": "33.0",
+      "attributes": {
+        "unit_of_measurement": "%"
+      },
+      "last_changed": "2026-12-31T00:15:36.955140+00:00",
+      "last_updated": "2026-12-31T00:15:36.955140+00:00",
+      "quality": "recorded"
+    },
+    {
+      "entity_id": "sensor.aq2_pm2_5",
+      "state": "9",
+      "attributes": {
+        "unit_of_measurement": "μg/m³"
+      },
+      "last_changed": "2026-12-31T00:15:36.804494+00:00",
+      "last_updated": "2026-12-31T00:15:36.804494+00:00",
+      "quality": "recorded"
+    },
+    {
+      "entity_id": "sensor.aq2_rssi",
+      "state": "-49",
+      "attributes": {
+        "unit_of_measurement": "dBm"
+      },
+      "last_changed": "2026-12-31T00:14:37.438891+00:00",
+      "last_updated": "2026-12-31T00:14:37.438891+00:00",
+      "quality": "recorded"
+    },
+    {
+      "entity_id": "sensor.aq2_temperatura",
+      "state": "21.2",
+      "attributes": {
+        "unit_of_measurement": "°C"
+      },
+      "last_changed": "2026-12-31T00:15:36.893089+00:00",
+      "last_updated": "2026-12-31T00:15:36.893089+00:00",
+      "quality": "recorded"
+    },
+    {
+      "entity_id": "sensor.aq3_compuestos_organicos_volatiles",
+      "state": "16.0",
+      "attributes": {
+        "unit_of_measurement": "μg/m³"
+      },
+      "last_changed": "2026-12-31T00:15:19.033000+00:00",
+      "last_updated": "2026-12-31T00:15:19.033000+00:00",
+      "quality": "recorded"
+    },
+    {
+      "entity_id": "sensor.aq3_concentracion_de_formaldehido",
+      "state": "0.04",
+      "attributes": {
+        "unit_of_measurement": "ppm"
+      },
+      "last_changed": "2026-12-31T00:15:18.969931+00:00",
+      "last_updated": "2026-12-31T00:15:18.969931+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq3_dioxido_de_carbono",
-      "state": "418.0",
+      "state": "421.0",
       "attributes": {
         "unit_of_measurement": "ppm"
       },
-      "last_changed": "2026-12-30T10:28:47.887604+00:00",
-      "last_updated": "2026-12-30T10:28:47.887604+00:00",
+      "last_changed": "2026-12-31T00:15:19.096303+00:00",
+      "last_updated": "2026-12-31T00:15:19.096303+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq3_humedad",
-      "state": "35.5",
+      "state": "37.3",
       "attributes": {
         "unit_of_measurement": "%"
       },
-      "last_changed": "2026-12-30T10:29:00.837356+00:00",
-      "last_updated": "2026-12-30T10:29:00.837356+00:00",
+      "last_changed": "2026-12-31T00:15:25.277141+00:00",
+      "last_updated": "2026-12-31T00:15:25.277141+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq3_pm2_5",
-      "state": "6",
+      "state": "2",
       "attributes": {
         "unit_of_measurement": "μg/m³"
       },
-      "last_changed": "2026-12-30T10:28:47.958898+00:00",
-      "last_updated": "2026-12-30T10:28:47.958898+00:00",
+      "last_changed": "2026-12-31T00:15:19.159480+00:00",
+      "last_updated": "2026-12-31T00:15:19.159480+00:00",
       "quality": "recorded"
     },
     {
@@ -725,28 +725,28 @@
       "attributes": {
         "unit_of_measurement": "dBm"
       },
-      "last_changed": "2026-12-30T10:28:55.798340+00:00",
-      "last_updated": "2026-12-30T10:28:55.798340+00:00",
+      "last_changed": "2026-12-31T00:14:37.439612+00:00",
+      "last_updated": "2026-12-31T00:14:37.439612+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq3_temperatura",
-      "state": "19.5",
+      "state": "19.4",
       "attributes": {
         "unit_of_measurement": "°C"
       },
-      "last_changed": "2026-12-30T10:29:00.768779+00:00",
-      "last_updated": "2026-12-30T10:29:00.768779+00:00",
+      "last_changed": "2026-12-31T00:15:25.213664+00:00",
+      "last_updated": "2026-12-31T00:15:25.213664+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq4_compuestos_organicos_volatiles",
-      "state": "15.0",
+      "state": "14.0",
       "attributes": {
         "unit_of_measurement": "μg/m³"
       },
-      "last_changed": "2026-12-30T10:29:08.468203+00:00",
-      "last_updated": "2026-12-30T10:29:08.468203+00:00",
+      "last_changed": "2026-12-31T00:15:28.054780+00:00",
+      "last_updated": "2026-12-31T00:15:28.054780+00:00",
       "quality": "recorded"
     },
     {
@@ -755,28 +755,28 @@
       "attributes": {
         "unit_of_measurement": "ppm"
       },
-      "last_changed": "2026-12-30T10:29:08.400117+00:00",
-      "last_updated": "2026-12-30T10:29:08.400117+00:00",
+      "last_changed": "2026-12-31T00:15:10.929820+00:00",
+      "last_updated": "2026-12-31T00:15:10.929820+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq4_dioxido_de_carbono",
-      "state": "423.0",
+      "state": "422.0",
       "attributes": {
         "unit_of_measurement": "ppm"
       },
-      "last_changed": "2026-12-30T10:29:08.534018+00:00",
-      "last_updated": "2026-12-30T10:29:08.534018+00:00",
+      "last_changed": "2026-12-31T00:15:28.116380+00:00",
+      "last_updated": "2026-12-31T00:15:28.116380+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq4_humedad",
-      "state": "35.3",
+      "state": "37.4",
       "attributes": {
         "unit_of_measurement": "%"
       },
-      "last_changed": "2026-12-30T10:29:06.885915+00:00",
-      "last_updated": "2026-12-30T10:29:06.885915+00:00",
+      "last_changed": "2026-12-31T00:15:22.682204+00:00",
+      "last_updated": "2026-12-31T00:15:22.682204+00:00",
       "quality": "recorded"
     },
     {
@@ -785,8 +785,8 @@
       "attributes": {
         "unit_of_measurement": "μg/m³"
       },
-      "last_changed": "2026-12-30T10:29:08.603325+00:00",
-      "last_updated": "2026-12-30T10:29:08.603325+00:00",
+      "last_changed": "2026-12-31T00:15:28.178635+00:00",
+      "last_updated": "2026-12-31T00:15:28.178635+00:00",
       "quality": "recorded"
     },
     {
@@ -795,68 +795,68 @@
       "attributes": {
         "unit_of_measurement": "dBm"
       },
-      "last_changed": "2026-12-30T10:27:10.763781+00:00",
-      "last_updated": "2026-12-30T10:27:10.763781+00:00",
+      "last_changed": "2026-12-31T00:12:17.394389+00:00",
+      "last_updated": "2026-12-31T00:12:17.394389+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq4_temperatura",
-      "state": "19.3",
+      "state": "19.4",
       "attributes": {
         "unit_of_measurement": "°C"
       },
-      "last_changed": "2026-12-30T10:29:06.798198+00:00",
-      "last_updated": "2026-12-30T10:29:06.798198+00:00",
+      "last_changed": "2026-12-31T00:15:22.620797+00:00",
+      "last_updated": "2026-12-31T00:15:22.620797+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq5_compuestos_organicos_volatiles",
-      "state": "10.0",
+      "state": "9.0",
       "attributes": {
         "unit_of_measurement": "μg/m³"
       },
-      "last_changed": "2026-12-30T10:28:58.064441+00:00",
-      "last_updated": "2026-12-30T10:28:58.064441+00:00",
+      "last_changed": "2026-12-31T00:15:28.415707+00:00",
+      "last_updated": "2026-12-31T00:15:28.415707+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq5_concentracion_de_formaldehido",
-      "state": "0.02",
+      "state": "0.03",
       "attributes": {
         "unit_of_measurement": "ppm"
       },
-      "last_changed": "2026-12-30T10:28:15.200153+00:00",
-      "last_updated": "2026-12-30T10:28:15.200153+00:00",
+      "last_changed": "2026-12-31T00:15:02.679651+00:00",
+      "last_updated": "2026-12-31T00:15:02.679651+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq5_dioxido_de_carbono",
-      "state": "414.0",
+      "state": "418.0",
       "attributes": {
         "unit_of_measurement": "ppm"
       },
-      "last_changed": "2026-12-30T10:28:58.133979+00:00",
-      "last_updated": "2026-12-30T10:28:58.133979+00:00",
+      "last_changed": "2026-12-31T00:15:28.478778+00:00",
+      "last_updated": "2026-12-31T00:15:28.478778+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq5_humedad",
-      "state": "36.2",
+      "state": "38.3",
       "attributes": {
         "unit_of_measurement": "%"
       },
-      "last_changed": "2026-12-30T10:29:04.749862+00:00",
-      "last_updated": "2026-12-30T10:29:04.749862+00:00",
+      "last_changed": "2026-12-31T00:15:39.847342+00:00",
+      "last_updated": "2026-12-31T00:15:39.847342+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq5_pm2_5",
-      "state": "6",
+      "state": "3",
       "attributes": {
         "unit_of_measurement": "μg/m³"
       },
-      "last_changed": "2026-12-30T10:28:58.202632+00:00",
-      "last_updated": "2026-12-30T10:28:58.202632+00:00",
+      "last_changed": "2026-12-31T00:15:28.539601+00:00",
+      "last_updated": "2026-12-31T00:15:28.539601+00:00",
       "quality": "recorded"
     },
     {
@@ -865,28 +865,28 @@
       "attributes": {
         "unit_of_measurement": "dBm"
       },
-      "last_changed": "2026-12-30T10:27:45.776229+00:00",
-      "last_updated": "2026-12-30T10:27:45.776229+00:00",
+      "last_changed": "2026-12-31T00:14:37.440335+00:00",
+      "last_updated": "2026-12-31T00:14:37.440335+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq5_temperatura",
-      "state": "19.1",
+      "state": "19.4",
       "attributes": {
         "unit_of_measurement": "°C"
       },
-      "last_changed": "2026-12-30T10:29:04.681700+00:00",
-      "last_updated": "2026-12-30T10:29:04.681700+00:00",
+      "last_changed": "2026-12-31T00:14:46.906025+00:00",
+      "last_updated": "2026-12-31T00:14:46.906025+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq6_compuestos_organicos_volatiles",
-      "state": "13.0",
+      "state": "11.0",
       "attributes": {
         "unit_of_measurement": "μg/m³"
       },
-      "last_changed": "2026-12-30T10:29:05.474302+00:00",
-      "last_updated": "2026-12-30T10:29:05.474302+00:00",
+      "last_changed": "2026-12-31T00:15:14.083423+00:00",
+      "last_updated": "2026-12-31T00:15:14.083423+00:00",
       "quality": "recorded"
     },
     {
@@ -895,98 +895,98 @@
       "attributes": {
         "unit_of_measurement": "ppm"
       },
-      "last_changed": "2026-12-30T10:29:05.407721+00:00",
-      "last_updated": "2026-12-30T10:29:05.407721+00:00",
+      "last_changed": "2026-12-31T00:15:31.184482+00:00",
+      "last_updated": "2026-12-31T00:15:31.184482+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq6_dioxido_de_carbono",
-      "state": "417.0",
+      "state": "418.0",
       "attributes": {
         "unit_of_measurement": "ppm"
       },
-      "last_changed": "2026-12-30T10:29:05.542675+00:00",
-      "last_updated": "2026-12-30T10:29:05.542675+00:00",
+      "last_changed": "2026-12-31T00:15:31.308036+00:00",
+      "last_updated": "2026-12-31T00:15:31.308036+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq6_humedad",
-      "state": "35.0",
+      "state": "37.4",
       "attributes": {
         "unit_of_measurement": "%"
       },
-      "last_changed": "2026-12-30T10:29:04.854655+00:00",
-      "last_updated": "2026-12-30T10:29:04.854655+00:00",
+      "last_changed": "2026-12-31T00:15:20.220801+00:00",
+      "last_updated": "2026-12-31T00:15:20.220801+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq6_pm2_5",
-      "state": "9",
+      "state": "7",
       "attributes": {
         "unit_of_measurement": "μg/m³"
       },
-      "last_changed": "2026-12-30T10:29:05.610566+00:00",
-      "last_updated": "2026-12-30T10:29:05.610566+00:00",
+      "last_changed": "2026-12-31T00:15:31.370406+00:00",
+      "last_updated": "2026-12-31T00:15:31.370406+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq6_rssi",
-      "state": "-34",
+      "state": "-35",
       "attributes": {
         "unit_of_measurement": "dBm"
       },
-      "last_changed": "2026-12-30T10:27:45.777146+00:00",
-      "last_updated": "2026-12-30T10:27:45.777146+00:00",
+      "last_changed": "2026-12-31T00:15:12.453457+00:00",
+      "last_updated": "2026-12-31T00:15:12.453457+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq6_temperatura",
-      "state": "19.5",
+      "state": "19.6",
       "attributes": {
         "unit_of_measurement": "°C"
       },
-      "last_changed": "2026-12-30T10:28:57.214068+00:00",
-      "last_updated": "2026-12-30T10:28:57.214068+00:00",
+      "last_changed": "2026-12-31T00:15:20.157849+00:00",
+      "last_updated": "2026-12-31T00:15:20.157849+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq7_compuestos_organicos_volatiles",
-      "state": "16.0",
+      "state": "19.0",
       "attributes": {
         "unit_of_measurement": "μg/m³"
       },
-      "last_changed": "2026-12-30T10:28:47.198370+00:00",
-      "last_updated": "2026-12-30T10:28:47.198370+00:00",
+      "last_changed": "2026-12-31T00:15:31.825602+00:00",
+      "last_updated": "2026-12-31T00:15:31.825602+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq7_concentracion_de_formaldehido",
-      "state": "0.03",
+      "state": "0.02",
       "attributes": {
         "unit_of_measurement": "ppm"
       },
-      "last_changed": "2026-12-30T10:28:47.121329+00:00",
-      "last_updated": "2026-12-30T10:28:47.121329+00:00",
+      "last_changed": "2026-12-31T00:15:06.166420+00:00",
+      "last_updated": "2026-12-31T00:15:06.166420+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq7_dioxido_de_carbono",
-      "state": "421.0",
+      "state": "423.0",
       "attributes": {
         "unit_of_measurement": "ppm"
       },
-      "last_changed": "2026-12-30T10:28:47.272296+00:00",
-      "last_updated": "2026-12-30T10:28:47.272296+00:00",
+      "last_changed": "2026-12-31T00:15:31.934282+00:00",
+      "last_updated": "2026-12-31T00:15:31.934282+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq7_humedad",
-      "state": "35.0",
+      "state": "36.5",
       "attributes": {
         "unit_of_measurement": "%"
       },
-      "last_changed": "2026-12-30T10:29:01.155652+00:00",
-      "last_updated": "2026-12-30T10:29:01.155652+00:00",
+      "last_changed": "2026-12-31T00:15:35.991145+00:00",
+      "last_updated": "2026-12-31T00:15:35.991145+00:00",
       "quality": "recorded"
     },
     {
@@ -995,8 +995,8 @@
       "attributes": {
         "unit_of_measurement": "μg/m³"
       },
-      "last_changed": "2026-12-30T10:28:47.341152+00:00",
-      "last_updated": "2026-12-30T10:28:47.341152+00:00",
+      "last_changed": "2026-12-31T00:15:32.026887+00:00",
+      "last_updated": "2026-12-31T00:15:32.026887+00:00",
       "quality": "recorded"
     },
     {
@@ -1005,68 +1005,68 @@
       "attributes": {
         "unit_of_measurement": "dBm"
       },
-      "last_changed": "2026-12-30T10:28:55.799524+00:00",
-      "last_updated": "2026-12-30T10:28:55.799524+00:00",
+      "last_changed": "2026-12-30T20:24:08.194388+00:00",
+      "last_updated": "2026-12-30T20:24:08.194388+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq7_temperatura",
-      "state": "19.7",
+      "state": "20.2",
       "attributes": {
         "unit_of_measurement": "°C"
       },
-      "last_changed": "2026-12-30T10:29:01.087265+00:00",
-      "last_updated": "2026-12-30T10:29:01.087265+00:00",
+      "last_changed": "2026-12-31T00:15:35.928081+00:00",
+      "last_updated": "2026-12-31T00:15:35.928081+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq8_compuestos_organicos_volatiles",
-      "state": "15.0",
+      "state": "17.0",
       "attributes": {
         "unit_of_measurement": "μg/m³"
       },
-      "last_changed": "2026-12-30T10:28:34.800398+00:00",
-      "last_updated": "2026-12-30T10:28:34.800398+00:00",
+      "last_changed": "2026-12-31T00:15:31.569160+00:00",
+      "last_updated": "2026-12-31T00:15:31.569160+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq8_concentracion_de_formaldehido",
-      "state": "0.02",
+      "state": "0.04",
       "attributes": {
         "unit_of_measurement": "ppm"
       },
-      "last_changed": "2026-12-30T10:29:00.378354+00:00",
-      "last_updated": "2026-12-30T10:29:00.378354+00:00",
+      "last_changed": "2026-12-31T00:15:31.507152+00:00",
+      "last_updated": "2026-12-31T00:15:31.507152+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq8_dioxido_de_carbono",
-      "state": "421.0",
+      "state": "423.0",
       "attributes": {
         "unit_of_measurement": "ppm"
       },
-      "last_changed": "2026-12-30T10:29:00.501855+00:00",
-      "last_updated": "2026-12-30T10:29:00.501855+00:00",
+      "last_changed": "2026-12-31T00:15:14.546375+00:00",
+      "last_updated": "2026-12-31T00:15:14.546375+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq8_humedad",
-      "state": "32.2",
+      "state": "32.4",
       "attributes": {
         "unit_of_measurement": "%"
       },
-      "last_changed": "2026-12-30T10:28:48.602486+00:00",
-      "last_updated": "2026-12-30T10:28:48.602486+00:00",
+      "last_changed": "2026-12-31T00:15:38.044482+00:00",
+      "last_updated": "2026-12-31T00:15:38.044482+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq8_pm2_5",
-      "state": "5",
+      "state": "4",
       "attributes": {
         "unit_of_measurement": "μg/m³"
       },
-      "last_changed": "2026-12-30T10:29:00.568163+00:00",
-      "last_updated": "2026-12-30T10:29:00.568163+00:00",
+      "last_changed": "2026-12-31T00:15:31.689775+00:00",
+      "last_updated": "2026-12-31T00:15:31.689775+00:00",
       "quality": "recorded"
     },
     {
@@ -1075,68 +1075,68 @@
       "attributes": {
         "unit_of_measurement": "dBm"
       },
-      "last_changed": "2026-12-30T10:26:35.751209+00:00",
-      "last_updated": "2026-12-30T10:26:35.751209+00:00",
+      "last_changed": "2026-12-31T00:14:37.441474+00:00",
+      "last_updated": "2026-12-31T00:14:37.441474+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq8_temperatura",
-      "state": "21.1",
+      "state": "22.3",
       "attributes": {
         "unit_of_measurement": "°C"
       },
-      "last_changed": "2026-12-30T10:28:48.523373+00:00",
-      "last_updated": "2026-12-30T10:28:48.523373+00:00",
+      "last_changed": "2026-12-31T00:15:07.797786+00:00",
+      "last_updated": "2026-12-31T00:15:07.797786+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq9_compuestos_organicos_volatiles",
-      "state": "13.0",
+      "state": "16.0",
       "attributes": {
         "unit_of_measurement": "μg/m³"
       },
-      "last_changed": "2026-12-30T10:28:24.989921+00:00",
-      "last_updated": "2026-12-30T10:28:24.989921+00:00",
+      "last_changed": "2026-12-31T00:15:31.923022+00:00",
+      "last_updated": "2026-12-31T00:15:31.923022+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq9_concentracion_de_formaldehido",
-      "state": "0.01",
+      "state": "0.03",
       "attributes": {
         "unit_of_measurement": "ppm"
       },
-      "last_changed": "2026-12-30T10:29:07.792864+00:00",
-      "last_updated": "2026-12-30T10:29:07.792864+00:00",
+      "last_changed": "2026-12-31T00:15:31.848716+00:00",
+      "last_updated": "2026-12-31T00:15:31.848716+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq9_dioxido_de_carbono",
-      "state": "415.0",
+      "state": "421.0",
       "attributes": {
         "unit_of_measurement": "ppm"
       },
-      "last_changed": "2026-12-30T10:29:07.978675+00:00",
-      "last_updated": "2026-12-30T10:29:07.978675+00:00",
+      "last_changed": "2026-12-31T00:15:14.824162+00:00",
+      "last_updated": "2026-12-31T00:15:14.824162+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq9_humedad",
-      "state": "35.9",
+      "state": "37.9",
       "attributes": {
         "unit_of_measurement": "%"
       },
-      "last_changed": "2026-12-30T10:29:06.821045+00:00",
-      "last_updated": "2026-12-30T10:29:06.821045+00:00",
+      "last_changed": "2026-12-31T00:15:20.974213+00:00",
+      "last_updated": "2026-12-31T00:15:20.974213+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq9_pm2_5",
-      "state": "2",
+      "state": "7",
       "attributes": {
         "unit_of_measurement": "μg/m³"
       },
-      "last_changed": "2026-12-30T10:29:08.051945+00:00",
-      "last_updated": "2026-12-30T10:29:08.051945+00:00",
+      "last_changed": "2026-12-31T00:15:32.060143+00:00",
+      "last_updated": "2026-12-31T00:15:32.060143+00:00",
       "quality": "recorded"
     },
     {
@@ -1145,18 +1145,18 @@
       "attributes": {
         "unit_of_measurement": "dBm"
       },
-      "last_changed": "2026-12-30T10:18:25.557973+00:00",
-      "last_updated": "2026-12-30T10:18:25.557973+00:00",
+      "last_changed": "2026-12-31T00:02:57.216151+00:00",
+      "last_updated": "2026-12-31T00:02:57.216151+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.aq9_temperatura",
-      "state": "19.5",
+      "state": "19.8",
       "attributes": {
         "unit_of_measurement": "°C"
       },
-      "last_changed": "2026-12-30T10:28:44.036941+00:00",
-      "last_updated": "2026-12-30T10:28:44.036941+00:00",
+      "last_changed": "2026-12-31T00:15:20.911680+00:00",
+      "last_updated": "2026-12-31T00:15:20.911680+00:00",
       "quality": "recorded"
     },
     {
@@ -1181,22 +1181,22 @@
     },
     {
       "entity_id": "sensor.co10_rssi",
-      "state": "-38",
+      "state": "-39",
       "attributes": {
         "unit_of_measurement": "dBm"
       },
-      "last_changed": "2026-12-30T10:27:10.767346+00:00",
-      "last_updated": "2026-12-30T10:27:10.767346+00:00",
+      "last_changed": "2026-12-30T23:38:26.779830+00:00",
+      "last_updated": "2026-12-30T23:38:26.779830+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.co10_temperatura",
-      "state": "15.37",
+      "state": "15.48",
       "attributes": {
         "unit_of_measurement": "°C"
       },
-      "last_changed": "2026-12-30T10:17:52.061183+00:00",
-      "last_updated": "2026-12-30T10:17:52.061183+00:00",
+      "last_changed": "2026-12-30T23:28:26.701422+00:00",
+      "last_updated": "2026-12-30T23:28:26.701422+00:00",
       "quality": "recorded"
     },
     {
@@ -1225,18 +1225,18 @@
       "attributes": {
         "unit_of_measurement": "dBm"
       },
-      "last_changed": "2026-12-30T10:25:25.726861+00:00",
-      "last_updated": "2026-12-30T10:25:25.726861+00:00",
+      "last_changed": "2026-12-30T22:06:50.062712+00:00",
+      "last_updated": "2026-12-30T22:06:50.062712+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.co1_temperatura",
-      "state": "17.81",
+      "state": "18.0",
       "attributes": {
         "unit_of_measurement": "°C"
       },
-      "last_changed": "2026-12-30T10:17:51.898159+00:00",
-      "last_updated": "2026-12-30T10:17:51.898159+00:00",
+      "last_changed": "2026-12-30T23:06:53.588140+00:00",
+      "last_updated": "2026-12-30T23:06:53.588140+00:00",
       "quality": "recorded"
     },
     {
@@ -1265,18 +1265,18 @@
       "attributes": {
         "unit_of_measurement": "dBm"
       },
-      "last_changed": "2026-12-30T10:28:20.788984+00:00",
-      "last_updated": "2026-12-30T10:28:20.788984+00:00",
+      "last_changed": "2026-12-30T23:17:26.373794+00:00",
+      "last_updated": "2026-12-30T23:17:26.373794+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.co2_temperatura",
-      "state": "17.86",
+      "state": "18.08",
       "attributes": {
         "unit_of_measurement": "°C"
       },
-      "last_changed": "2026-12-30T10:17:51.916065+00:00",
-      "last_updated": "2026-12-30T10:17:51.916065+00:00",
+      "last_changed": "2026-12-30T22:17:14.011075+00:00",
+      "last_updated": "2026-12-30T22:17:14.011075+00:00",
       "quality": "recorded"
     },
     {
@@ -1305,18 +1305,18 @@
       "attributes": {
         "unit_of_measurement": "dBm"
       },
-      "last_changed": "2026-12-30T10:26:00.740292+00:00",
-      "last_updated": "2026-12-30T10:26:00.740292+00:00",
+      "last_changed": "2026-12-30T23:44:51.900893+00:00",
+      "last_updated": "2026-12-30T23:44:51.900893+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.co3_temperatura",
-      "state": "17.75",
+      "state": "17.77",
       "attributes": {
         "unit_of_measurement": "°C"
       },
-      "last_changed": "2026-12-30T10:17:51.933720+00:00",
-      "last_updated": "2026-12-30T10:17:51.933720+00:00",
+      "last_changed": "2026-12-31T00:02:54.492758+00:00",
+      "last_updated": "2026-12-31T00:02:54.492758+00:00",
       "quality": "recorded"
     },
     {
@@ -1341,22 +1341,22 @@
     },
     {
       "entity_id": "sensor.co4_rssi",
-      "state": "-47",
+      "state": "-48",
       "attributes": {
         "unit_of_measurement": "dBm"
       },
-      "last_changed": "2026-12-30T10:24:50.713282+00:00",
-      "last_updated": "2026-12-30T10:24:50.713282+00:00",
+      "last_changed": "2026-12-31T00:06:27.277129+00:00",
+      "last_updated": "2026-12-31T00:06:27.277129+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.co4_temperatura",
-      "state": "17.77",
+      "state": "17.83",
       "attributes": {
         "unit_of_measurement": "°C"
       },
-      "last_changed": "2026-12-30T10:17:51.951442+00:00",
-      "last_updated": "2026-12-30T10:17:51.951442+00:00",
+      "last_changed": "2026-12-30T23:55:48.942977+00:00",
+      "last_updated": "2026-12-30T23:55:48.942977+00:00",
       "quality": "recorded"
     },
     {
@@ -1385,18 +1385,18 @@
       "attributes": {
         "unit_of_measurement": "dBm"
       },
-      "last_changed": "2026-12-30T10:19:00.568876+00:00",
-      "last_updated": "2026-12-30T10:19:00.568876+00:00",
+      "last_changed": "2026-12-30T18:07:35.727981+00:00",
+      "last_updated": "2026-12-30T18:07:35.727981+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.co5_temperatura",
-      "state": "17.45",
+      "state": "17.65",
       "attributes": {
         "unit_of_measurement": "°C"
       },
-      "last_changed": "2026-12-30T10:17:51.971505+00:00",
-      "last_updated": "2026-12-30T10:17:51.971505+00:00",
+      "last_changed": "2026-12-31T00:08:22.932427+00:00",
+      "last_updated": "2026-12-31T00:08:22.932427+00:00",
       "quality": "recorded"
     },
     {
@@ -1425,18 +1425,18 @@
       "attributes": {
         "unit_of_measurement": "dBm"
       },
-      "last_changed": "2026-12-30T10:19:00.569527+00:00",
-      "last_updated": "2026-12-30T10:19:00.569527+00:00",
+      "last_changed": "2026-12-31T00:01:47.198150+00:00",
+      "last_updated": "2026-12-31T00:01:47.198150+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.co6_temperatura",
-      "state": "17.15",
+      "state": "17.62",
       "attributes": {
         "unit_of_measurement": "°C"
       },
-      "last_changed": "2026-12-30T10:17:51.988423+00:00",
-      "last_updated": "2026-12-30T10:17:51.988423+00:00",
+      "last_changed": "2026-12-31T00:01:24.489054+00:00",
+      "last_updated": "2026-12-31T00:01:24.489054+00:00",
       "quality": "recorded"
     },
     {
@@ -1461,22 +1461,22 @@
     },
     {
       "entity_id": "sensor.co7_rssi",
-      "state": "-40",
+      "state": "-41",
       "attributes": {
         "unit_of_measurement": "dBm"
       },
-      "last_changed": "2026-12-30T10:24:50.714260+00:00",
-      "last_updated": "2026-12-30T10:24:50.714260+00:00",
+      "last_changed": "2026-12-30T23:58:52.146878+00:00",
+      "last_updated": "2026-12-30T23:58:52.146878+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.co7_temperatura",
-      "state": "17.13",
+      "state": "17.62",
       "attributes": {
         "unit_of_measurement": "°C"
       },
-      "last_changed": "2026-12-30T10:24:28.605720+00:00",
-      "last_updated": "2026-12-30T10:24:28.605720+00:00",
+      "last_changed": "2026-12-30T23:28:36.347960+00:00",
+      "last_updated": "2026-12-30T23:28:36.347960+00:00",
       "quality": "recorded"
     },
     {
@@ -1505,18 +1505,18 @@
       "attributes": {
         "unit_of_measurement": "dBm"
       },
-      "last_changed": "2026-12-30T10:25:25.731156+00:00",
-      "last_updated": "2026-12-30T10:25:25.731156+00:00",
+      "last_changed": "2026-12-31T00:12:17.397968+00:00",
+      "last_updated": "2026-12-31T00:12:17.397968+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.co8_temperatura",
-      "state": "16.94",
+      "state": "17.34",
       "attributes": {
         "unit_of_measurement": "°C"
       },
-      "last_changed": "2026-12-30T10:17:52.024518+00:00",
-      "last_updated": "2026-12-30T10:17:52.024518+00:00",
+      "last_changed": "2026-12-31T00:11:58.504122+00:00",
+      "last_updated": "2026-12-31T00:11:58.504122+00:00",
       "quality": "recorded"
     },
     {
@@ -1541,22 +1541,22 @@
     },
     {
       "entity_id": "sensor.co9_rssi",
-      "state": "unknown",
+      "state": "-42",
       "attributes": {
         "unit_of_measurement": "dBm"
       },
-      "last_changed": "2026-12-30T10:17:52.033677+00:00",
-      "last_updated": "2026-12-30T10:17:52.033677+00:00",
-      "quality": "unknown"
+      "last_changed": "2026-12-30T22:29:00.463430+00:00",
+      "last_updated": "2026-12-30T22:29:00.463430+00:00",
+      "quality": "recorded"
     },
     {
       "entity_id": "sensor.co9_temperatura",
-      "state": "14.87",
+      "state": "15.0",
       "attributes": {
         "unit_of_measurement": "°C"
       },
-      "last_changed": "2026-12-30T10:17:52.042547+00:00",
-      "last_updated": "2026-12-30T10:17:52.042547+00:00",
+      "last_changed": "2026-12-30T23:26:40.623075+00:00",
+      "last_updated": "2026-12-30T23:26:40.623075+00:00",
       "quality": "recorded"
     },
     {
@@ -1571,22 +1571,22 @@
     },
     {
       "entity_id": "sensor.ewelink_snzb_02p_humedad",
-      "state": "37.5",
+      "state": "38.8",
       "attributes": {
         "unit_of_measurement": "%"
       },
-      "last_changed": "2026-12-30T10:17:51.461389+00:00",
-      "last_updated": "2026-12-30T10:17:51.461389+00:00",
+      "last_changed": "2026-12-30T23:25:39.254408+00:00",
+      "last_updated": "2026-12-30T23:25:39.254408+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.ewelink_snzb_02p_temperatura",
-      "state": "17.8",
+      "state": "18.0",
       "attributes": {
         "unit_of_measurement": "°C"
       },
-      "last_changed": "2026-12-30T10:28:24.086584+00:00",
-      "last_updated": "2026-12-30T10:28:24.086584+00:00",
+      "last_changed": "2026-12-30T23:41:11.948446+00:00",
+      "last_updated": "2026-12-30T23:41:11.948446+00:00",
       "quality": "recorded"
     },
     {
@@ -1595,8 +1595,8 @@
       "attributes": {
         "unit_of_measurement": "dBm"
       },
-      "last_changed": "2026-12-30T10:17:56.474281+00:00",
-      "last_updated": "2026-12-30T10:17:56.474281+00:00",
+      "last_changed": "2026-12-31T00:11:42.388493+00:00",
+      "last_updated": "2026-12-31T00:11:42.388493+00:00",
       "quality": "recorded"
     },
     {
@@ -1629,12 +1629,12 @@
     },
     {
       "entity_id": "sensor.l1_iluminancia",
-      "state": "14",
+      "state": "10",
       "attributes": {
         "unit_of_measurement": "lx"
       },
-      "last_changed": "2026-12-30T10:26:02.274448+00:00",
-      "last_updated": "2026-12-30T10:26:02.274448+00:00",
+      "last_changed": "2026-12-30T23:48:21.379824+00:00",
+      "last_updated": "2026-12-30T23:48:21.379824+00:00",
       "quality": "recorded"
     },
     {
@@ -1687,12 +1687,12 @@
     },
     {
       "entity_id": "sensor.l2_iluminancia",
-      "state": "4",
+      "state": "0",
       "attributes": {
         "unit_of_measurement": "lx"
       },
-      "last_changed": "2026-12-30T10:27:43.023310+00:00",
-      "last_updated": "2026-12-30T10:27:43.023310+00:00",
+      "last_changed": "2026-12-30T15:50:06.975885+00:00",
+      "last_updated": "2026-12-30T15:50:06.975885+00:00",
       "quality": "recorded"
     },
     {
@@ -1701,8 +1701,8 @@
       "attributes": {
         "unit_of_measurement": "dBm"
       },
-      "last_changed": "2026-12-30T10:20:10.593745+00:00",
-      "last_updated": "2026-12-30T10:20:10.593745+00:00",
+      "last_changed": "2026-12-30T22:57:35.981928+00:00",
+      "last_updated": "2026-12-30T22:57:35.981928+00:00",
       "quality": "recorded"
     },
     {
@@ -1737,12 +1737,12 @@
     },
     {
       "entity_id": "sensor.l3_iluminancia",
-      "state": "9",
+      "state": "0",
       "attributes": {
         "unit_of_measurement": "lx"
       },
-      "last_changed": "2026-12-30T10:19:38.261033+00:00",
-      "last_updated": "2026-12-30T10:19:38.261033+00:00",
+      "last_changed": "2026-12-30T16:09:35.917697+00:00",
+      "last_updated": "2026-12-30T16:09:35.917697+00:00",
       "quality": "recorded"
     },
     {
@@ -1759,8 +1759,8 @@
       "attributes": {
         "unit_of_measurement": "dBm"
       },
-      "last_changed": "2026-12-30T10:20:10.595011+00:00",
-      "last_updated": "2026-12-30T10:20:10.595011+00:00",
+      "last_changed": "2026-12-31T00:09:57.350437+00:00",
+      "last_updated": "2026-12-31T00:09:57.350437+00:00",
       "quality": "recorded"
     },
     {
@@ -1795,12 +1795,12 @@
     },
     {
       "entity_id": "sensor.l4_iluminancia",
-      "state": "15",
+      "state": "0",
       "attributes": {
         "unit_of_measurement": "lx"
       },
-      "last_changed": "2026-12-30T10:17:52.128329+00:00",
-      "last_updated": "2026-12-30T10:17:52.128329+00:00",
+      "last_changed": "2026-12-30T16:45:14.254329+00:00",
+      "last_updated": "2026-12-30T16:45:14.254329+00:00",
       "quality": "recorded"
     },
     {
@@ -1827,8 +1827,8 @@
       "entity_id": "sensor.laboratorio_tp_link_router_active_bands",
       "state": "B3",
       "attributes": {},
-      "last_changed": "2026-12-30T06:03:02.521954+00:00",
-      "last_updated": "2026-12-30T06:03:02.521954+00:00",
+      "last_changed": "2026-12-30T18:23:03.585853+00:00",
+      "last_updated": "2026-12-30T18:23:03.585853+00:00",
       "quality": "recorded"
     },
     {
@@ -1843,28 +1843,28 @@
       "entity_id": "sensor.laboratorio_tp_link_router_lte_anchor_e_arfcn",
       "state": "1301",
       "attributes": {},
-      "last_changed": "2026-12-30T06:03:02.526029+00:00",
-      "last_updated": "2026-12-30T06:03:02.526029+00:00",
+      "last_changed": "2026-12-30T18:23:03.586822+00:00",
+      "last_updated": "2026-12-30T18:23:03.586822+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.laboratorio_tp_link_router_lte_current_rx_speed",
-      "state": "13023",
+      "state": "5",
       "attributes": {
         "unit_of_measurement": "B/s"
       },
-      "last_changed": "2026-12-30T10:28:55.542241+00:00",
-      "last_updated": "2026-12-30T10:28:55.542241+00:00",
+      "last_changed": "2026-12-31T00:14:51.520307+00:00",
+      "last_updated": "2026-12-31T00:14:51.520307+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.laboratorio_tp_link_router_lte_current_tx_speed",
-      "state": "7803",
+      "state": "15",
       "attributes": {
         "unit_of_measurement": "B/s"
       },
-      "last_changed": "2026-12-30T10:28:55.542461+00:00",
-      "last_updated": "2026-12-30T10:28:55.542461+00:00",
+      "last_changed": "2026-12-31T00:14:51.520441+00:00",
+      "last_updated": "2026-12-31T00:14:51.520441+00:00",
       "quality": "recorded"
     },
     {
@@ -1885,22 +1885,22 @@
     },
     {
       "entity_id": "sensor.laboratorio_tp_link_router_lte_rsrp",
-      "state": "-84",
+      "state": "-87",
       "attributes": {
         "unit_of_measurement": "dBm"
       },
-      "last_changed": "2026-12-30T10:12:27.539548+00:00",
-      "last_updated": "2026-12-30T10:12:27.539548+00:00",
+      "last_changed": "2026-12-31T00:10:09.536523+00:00",
+      "last_updated": "2026-12-31T00:10:09.536523+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.laboratorio_tp_link_router_lte_rsrq",
-      "state": "-10",
+      "state": "-9",
       "attributes": {
         "unit_of_measurement": "dB"
       },
-      "last_changed": "2026-12-30T09:46:34.607445+00:00",
-      "last_updated": "2026-12-30T09:46:34.607445+00:00",
+      "last_changed": "2026-12-31T00:10:09.536663+00:00",
+      "last_updated": "2026-12-31T00:10:09.536663+00:00",
       "quality": "recorded"
     },
     {
@@ -1923,22 +1923,22 @@
     },
     {
       "entity_id": "sensor.laboratorio_tp_link_router_lte_snr",
-      "state": "1.0",
+      "state": "5.0",
       "attributes": {
         "unit_of_measurement": "dB"
       },
-      "last_changed": "2026-12-30T10:28:55.543079+00:00",
-      "last_updated": "2026-12-30T10:28:55.543079+00:00",
+      "last_changed": "2026-12-31T00:14:51.520985+00:00",
+      "last_updated": "2026-12-31T00:14:51.520985+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.laboratorio_tp_link_router_lte_total_statistics",
-      "state": "1135130943",
+      "state": "1176745727",
       "attributes": {
         "unit_of_measurement": "B"
       },
-      "last_changed": "2026-12-30T10:28:55.541873+00:00",
-      "last_updated": "2026-12-30T10:28:55.541873+00:00",
+      "last_changed": "2026-12-31T00:14:51.520104+00:00",
+      "last_updated": "2026-12-31T00:14:51.520104+00:00",
       "quality": "recorded"
     },
     {
@@ -1985,12 +1985,12 @@
     },
     {
       "entity_id": "sensor.t10_humedad",
-      "state": "42.0",
+      "state": "43.9",
       "attributes": {
         "unit_of_measurement": "%"
       },
-      "last_changed": "2026-12-30T10:17:51.582569+00:00",
-      "last_updated": "2026-12-30T10:17:51.582569+00:00",
+      "last_changed": "2026-12-30T23:01:39.076510+00:00",
+      "last_updated": "2026-12-30T23:01:39.076510+00:00",
       "quality": "recorded"
     },
     {
@@ -1999,38 +1999,38 @@
       "attributes": {
         "unit_of_measurement": "dBm"
       },
-      "last_changed": "2026-12-30T10:20:45.599404+00:00",
-      "last_updated": "2026-12-30T10:20:45.599404+00:00",
+      "last_changed": "2026-12-30T22:44:10.720147+00:00",
+      "last_updated": "2026-12-30T22:44:10.720147+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.t10_temperatura",
-      "state": "15.2",
+      "state": "15.3",
       "attributes": {
         "unit_of_measurement": "°C"
       },
-      "last_changed": "2026-12-30T10:17:51.580055+00:00",
-      "last_updated": "2026-12-30T10:17:51.580055+00:00",
+      "last_changed": "2026-12-30T17:00:24.971245+00:00",
+      "last_updated": "2026-12-30T17:00:24.971245+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.t1_rssi",
-      "state": "-54",
+      "state": "-55",
       "attributes": {
         "unit_of_measurement": "dBm"
       },
-      "last_changed": "2026-12-30T10:26:35.746623+00:00",
-      "last_updated": "2026-12-30T10:26:35.746623+00:00",
+      "last_changed": "2026-12-30T23:57:07.104788+00:00",
+      "last_updated": "2026-12-30T23:57:07.104788+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.t2_rssi",
-      "state": "-39",
+      "state": "-38",
       "attributes": {
         "unit_of_measurement": "dBm"
       },
-      "last_changed": "2026-12-30T10:28:20.783560+00:00",
-      "last_updated": "2026-12-30T10:28:20.783560+00:00",
+      "last_changed": "2026-12-31T00:11:07.362984+00:00",
+      "last_updated": "2026-12-31T00:11:07.362984+00:00",
       "quality": "recorded"
     },
     {
@@ -2045,32 +2045,32 @@
     },
     {
       "entity_id": "sensor.t3_humedad",
-      "state": "37.7",
+      "state": "39.3",
       "attributes": {
         "unit_of_measurement": "%"
       },
-      "last_changed": "2026-12-30T10:17:51.476302+00:00",
-      "last_updated": "2026-12-30T10:17:51.476302+00:00",
+      "last_changed": "2026-12-30T23:12:23.132244+00:00",
+      "last_updated": "2026-12-30T23:12:23.132244+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.t3_rssi",
-      "state": "-40",
+      "state": "-41",
       "attributes": {
         "unit_of_measurement": "dBm"
       },
-      "last_changed": "2026-12-30T10:23:40.685019+00:00",
-      "last_updated": "2026-12-30T10:23:40.685019+00:00",
+      "last_changed": "2026-12-30T23:57:42.118306+00:00",
+      "last_updated": "2026-12-30T23:57:42.118306+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.t3_temperatura",
-      "state": "17.5",
+      "state": "17.6",
       "attributes": {
         "unit_of_measurement": "°C"
       },
-      "last_changed": "2026-12-30T10:17:51.473394+00:00",
-      "last_updated": "2026-12-30T10:17:51.473394+00:00",
+      "last_changed": "2026-12-30T18:09:24.603547+00:00",
+      "last_updated": "2026-12-30T18:09:24.603547+00:00",
       "quality": "recorded"
     },
     {
@@ -2085,12 +2085,12 @@
     },
     {
       "entity_id": "sensor.t4_humedad",
-      "state": "37.5",
+      "state": "39.1",
       "attributes": {
         "unit_of_measurement": "%"
       },
-      "last_changed": "2026-12-30T10:17:51.491649+00:00",
-      "last_updated": "2026-12-30T10:17:51.491649+00:00",
+      "last_changed": "2026-12-31T00:02:16.460680+00:00",
+      "last_updated": "2026-12-31T00:02:16.460680+00:00",
       "quality": "recorded"
     },
     {
@@ -2099,18 +2099,18 @@
       "attributes": {
         "unit_of_measurement": "dBm"
       },
-      "last_changed": "2026-12-30T10:24:15.696619+00:00",
-      "last_updated": "2026-12-30T10:24:15.696619+00:00",
+      "last_changed": "2026-12-30T23:26:11.545450+00:00",
+      "last_updated": "2026-12-30T23:26:11.545450+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.t4_temperatura",
-      "state": "17.6",
+      "state": "17.7",
       "attributes": {
         "unit_of_measurement": "°C"
       },
-      "last_changed": "2026-12-30T10:17:51.488936+00:00",
-      "last_updated": "2026-12-30T10:17:51.488936+00:00",
+      "last_changed": "2026-12-31T00:10:55.529702+00:00",
+      "last_updated": "2026-12-31T00:10:55.529702+00:00",
       "quality": "recorded"
     },
     {
@@ -2125,12 +2125,12 @@
     },
     {
       "entity_id": "sensor.t5_humedad",
-      "state": "38.1",
+      "state": "39.5",
       "attributes": {
         "unit_of_measurement": "%"
       },
-      "last_changed": "2026-12-30T10:17:51.506732+00:00",
-      "last_updated": "2026-12-30T10:17:51.506732+00:00",
+      "last_changed": "2026-12-31T00:10:18.687013+00:00",
+      "last_updated": "2026-12-31T00:10:18.687013+00:00",
       "quality": "recorded"
     },
     {
@@ -2139,18 +2139,18 @@
       "attributes": {
         "unit_of_measurement": "dBm"
       },
-      "last_changed": "2026-12-30T10:20:10.587485+00:00",
-      "last_updated": "2026-12-30T10:20:10.587485+00:00",
+      "last_changed": "2026-12-31T00:01:47.189293+00:00",
+      "last_updated": "2026-12-31T00:01:47.189293+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.t5_temperatura",
-      "state": "17.4",
+      "state": "17.6",
       "attributes": {
         "unit_of_measurement": "°C"
       },
-      "last_changed": "2026-12-30T10:17:51.502660+00:00",
-      "last_updated": "2026-12-30T10:17:51.502660+00:00",
+      "last_changed": "2026-12-30T16:48:07.212030+00:00",
+      "last_updated": "2026-12-30T16:48:07.212030+00:00",
       "quality": "recorded"
     },
     {
@@ -2165,12 +2165,12 @@
     },
     {
       "entity_id": "sensor.t6_humedad",
-      "state": "38.1",
+      "state": "39.3",
       "attributes": {
         "unit_of_measurement": "%"
       },
-      "last_changed": "2026-12-30T10:18:08.036043+00:00",
-      "last_updated": "2026-12-30T10:18:08.036043+00:00",
+      "last_changed": "2026-12-30T23:35:32.993084+00:00",
+      "last_updated": "2026-12-30T23:35:32.993084+00:00",
       "quality": "recorded"
     },
     {
@@ -2179,18 +2179,18 @@
       "attributes": {
         "unit_of_measurement": "dBm"
       },
-      "last_changed": "2026-12-30T10:18:25.547955+00:00",
-      "last_updated": "2026-12-30T10:18:25.547955+00:00",
+      "last_changed": "2026-12-30T23:34:56.707676+00:00",
+      "last_updated": "2026-12-30T23:34:56.707676+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.t6_temperatura",
-      "state": "17.1",
+      "state": "17.4",
       "attributes": {
         "unit_of_measurement": "°C"
       },
-      "last_changed": "2026-12-30T10:17:51.517793+00:00",
-      "last_updated": "2026-12-30T10:17:51.517793+00:00",
+      "last_changed": "2026-12-30T14:32:55.700273+00:00",
+      "last_updated": "2026-12-30T14:32:55.700273+00:00",
       "quality": "recorded"
     },
     {
@@ -2205,32 +2205,32 @@
     },
     {
       "entity_id": "sensor.t7_humedad",
-      "state": "38.3",
+      "state": "39.3",
       "attributes": {
         "unit_of_measurement": "%"
       },
-      "last_changed": "2026-12-30T10:17:51.536418+00:00",
-      "last_updated": "2026-12-30T10:17:51.536418+00:00",
+      "last_changed": "2026-12-30T23:28:00.459952+00:00",
+      "last_updated": "2026-12-30T23:28:00.459952+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.t7_rssi",
-      "state": "-40",
+      "state": "-41",
       "attributes": {
         "unit_of_measurement": "dBm"
       },
-      "last_changed": "2026-12-30T10:25:25.721812+00:00",
-      "last_updated": "2026-12-30T10:25:25.721812+00:00",
+      "last_changed": "2026-12-31T00:06:27.273108+00:00",
+      "last_updated": "2026-12-31T00:06:27.273108+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.t7_temperatura",
-      "state": "17.3",
+      "state": "17.7",
       "attributes": {
         "unit_of_measurement": "°C"
       },
-      "last_changed": "2026-12-30T10:17:51.533591+00:00",
-      "last_updated": "2026-12-30T10:17:51.533591+00:00",
+      "last_changed": "2026-12-30T19:19:51.099008+00:00",
+      "last_updated": "2026-12-30T19:19:51.099008+00:00",
       "quality": "recorded"
     },
     {
@@ -2245,12 +2245,12 @@
     },
     {
       "entity_id": "sensor.t8_humedad",
-      "state": "39.8",
+      "state": "41.0",
       "attributes": {
         "unit_of_measurement": "%"
       },
-      "last_changed": "2026-12-30T10:17:51.554816+00:00",
-      "last_updated": "2026-12-30T10:17:51.554816+00:00",
+      "last_changed": "2026-12-30T23:39:37.045945+00:00",
+      "last_updated": "2026-12-30T23:39:37.045945+00:00",
       "quality": "recorded"
     },
     {
@@ -2259,18 +2259,18 @@
       "attributes": {
         "unit_of_measurement": "dBm"
       },
-      "last_changed": "2026-12-30T10:21:20.610594+00:00",
-      "last_updated": "2026-12-30T10:21:20.610594+00:00",
+      "last_changed": "2026-12-30T22:48:15.790712+00:00",
+      "last_updated": "2026-12-30T22:48:15.790712+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.t8_temperatura",
-      "state": "16.7",
+      "state": "17.0",
       "attributes": {
         "unit_of_measurement": "°C"
       },
-      "last_changed": "2026-12-30T10:17:51.551831+00:00",
-      "last_updated": "2026-12-30T10:17:51.551831+00:00",
+      "last_changed": "2026-12-30T21:50:16.675628+00:00",
+      "last_updated": "2026-12-30T21:50:16.675628+00:00",
       "quality": "recorded"
     },
     {
@@ -2285,12 +2285,12 @@
     },
     {
       "entity_id": "sensor.t9_humedad",
-      "state": "43.4",
+      "state": "45.5",
       "attributes": {
         "unit_of_measurement": "%"
       },
-      "last_changed": "2026-12-30T10:17:51.569177+00:00",
-      "last_updated": "2026-12-30T10:17:51.569177+00:00",
+      "last_changed": "2026-12-31T00:13:02.777858+00:00",
+      "last_updated": "2026-12-31T00:13:02.777858+00:00",
       "quality": "recorded"
     },
     {
@@ -2299,18 +2299,18 @@
       "attributes": {
         "unit_of_measurement": "dBm"
       },
-      "last_changed": "2026-12-30T10:21:20.630060+00:00",
-      "last_updated": "2026-12-30T10:21:20.630060+00:00",
+      "last_changed": "2026-12-30T22:13:50.192229+00:00",
+      "last_updated": "2026-12-30T22:13:50.192229+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.t9_temperatura",
-      "state": "14.7",
+      "state": "14.9",
       "attributes": {
         "unit_of_measurement": "°C"
       },
-      "last_changed": "2026-12-30T10:17:51.566502+00:00",
-      "last_updated": "2026-12-30T10:17:51.566502+00:00",
+      "last_changed": "2026-12-30T22:33:30.548112+00:00",
+      "last_updated": "2026-12-30T22:33:30.548112+00:00",
       "quality": "recorded"
     },
     {
@@ -2325,22 +2325,22 @@
     },
     {
       "entity_id": "sensor.temp1_snzb_02p_humedad",
-      "state": "36.8",
+      "state": "38.5",
       "attributes": {
         "unit_of_measurement": "%"
       },
-      "last_changed": "2026-12-30T10:29:07.856776+00:00",
-      "last_updated": "2026-12-30T10:29:07.856776+00:00",
+      "last_changed": "2026-12-30T23:29:27.067482+00:00",
+      "last_updated": "2026-12-30T23:29:27.067482+00:00",
       "quality": "recorded"
     },
     {
       "entity_id": "sensor.temp1_snzb_02p_temperatura",
-      "state": "18.0",
+      "state": "18.2",
       "attributes": {
         "unit_of_measurement": "°C"
       },
-      "last_changed": "2026-12-30T10:26:21.651342+00:00",
-      "last_updated": "2026-12-30T10:26:21.651342+00:00",
+      "last_changed": "2026-12-30T22:26:39.483705+00:00",
+      "last_updated": "2026-12-30T22:26:39.483705+00:00",
       "quality": "recorded"
     },
     {

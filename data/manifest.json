@@ -604,17 +604,44 @@
       "rows": 261728,
       "sha256": "4c10d907ce2e5fd8ef355e19d46783a95a2ca1e82e49367bff0892236a20860d",
       "status": "ok"
+    },
+    "2026-12-30": {
+      "bytes": 3088567,
+      "date_utc": "2026-12-30",
+      "entities_with_records": 240,
+      "entities_without_records": [
+        "sensor.laboratorio_tp_link_router_connection_type",
+        "sensor.laboratorio_tp_link_router_lte_isp_name",
+        "sensor.laboratorio_tp_link_router_lte_network_type_info",
+        "sensor.laboratorio_tp_link_router_lte_signal_level",
+        "sensor.laboratorio_tp_link_router_lte_sim_status_info",
+        "sensor.laboratorio_tp_link_router_total_clients",
+        "sensor.laboratorio_tp_link_router_total_guest_wifi_clients",
+        "sensor.laboratorio_tp_link_router_total_main_wifi_clients",
+        "sensor.laboratorio_tp_link_router_total_wired_clients"
+      ],
+      "exported_at_utc": "2026-12-31T00:17:00.933929Z",
+      "git_blob_sha": "4d1d14a73b923134d3ee17b85c089679f88a6148",
+      "path": "history/2026/12/2026-12-30.csv.gz",
+      "quality_counts": {
+        "recorded": 265770,
+        "unavailable": 657,
+        "unknown": 73
+      },
+      "rows": 266500,
+      "sha256": "cc2967948b8856edffcd4addd826f174f3ee6005b6ad1a0edc041d6a8990921f",
+      "status": "ok"
     }
   },
   "entity_count": 249,
   "latest": {
-    "bytes": 70719,
-    "generated_at_utc": "2026-12-30T10:29:10.061978Z",
-    "git_blob_sha": "11862a4f059119c15dc50abf939091d78bf367e9",
+    "bytes": 70702,
+    "generated_at_utc": "2026-12-31T00:15:41.958816Z",
+    "git_blob_sha": "233810f85356de346ba4a0d5f920bf5473cb089c",
     "path": "latest.json",
     "present_count": 249,
-    "schedule_day_utc": "2026-12-30",
-    "sha256": "4ee52618b0f562e9a8eb56884fc270aa0b0cb42cd86b003c7d0aa9204da5e809"
+    "schedule_day_utc": "2026-12-31",
+    "sha256": "bfc89e9825a4cfe6897d0ec4d28cc955001e24f24c648d6fd4474137a8dc0bf7"
   },
   "layout": {
     "bytes": 3604,
@@ -625,5 +652,5 @@
   "schema_version": 1,
   "source": "Home Assistant Recorder",
   "timezone": "UTC",
-  "updated_at_utc": "2026-12-30T10:29:10.084810Z"
+  "updated_at_utc": "2026-12-31T00:17:03.574837Z"
 }
